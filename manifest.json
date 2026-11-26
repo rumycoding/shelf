@@ -72,6 +72,27 @@
       "height": 600,
       "alt": "4150.jpg",
       "source": ""
+    },
+    "image-acfd0fd1-685": {
+      "path": "assets/image-acfd0fd1-685-d4b6bd23c0db670d.webp",
+      "width": 256,
+      "height": 384,
+      "alt": "OIP.webp",
+      "source": ""
+    },
+    "image-d30a01f2-535": {
+      "path": "assets/image-d30a01f2-535-122c0fb3b02e6478.webp",
+      "width": 1600,
+      "height": 1000,
+      "alt": "屏幕截图 2026-10-25 013751.png",
+      "source": ""
+    },
+    "image-572862ba-616": {
+      "path": "assets/image-572862ba-616-d99c19bbd7e90c45.webp",
+      "width": 1600,
+      "height": 1000,
+      "alt": "屏幕截图 2026-11-16 232157.png",
+      "source": ""
     }
   },
   "items": [
@@ -1756,6 +1777,130 @@
         }
       ],
       "originalImageLayout": "equal"
+    },
+    {
+      "id": "game-black-sheep-town",
+      "title": "BLACK SHEEP TOWN",
+      "creators": [
+        "BA-KU",
+        "濑户口廉也"
+      ],
+      "tags": [
+        "AVG",
+        "群像剧",
+        "多主控",
+        "黑帮",
+        "架空都市",
+        "独立游戏"
+      ],
+      "rating": 3.9,
+      "recordedAt": "2026-11-26",
+      "completedAt": "2026-11-17",
+      "summary": "追寻意义的黑羊们",
+      "review": [
+        {
+          "id": "bst-review-1",
+          "type": "paragraph",
+          "spoiler": false,
+          "content": [
+            {
+              "type": "text",
+              "text": "这部作品读起来要比濑户口别的作品明亮不少，可能和主题曲也有关系，而作品的开头就是婚礼现场，就奠定了这种欢快的基调。但是在此基础上，之后的走向却是一直向下的，故事一路读下去，我们见证了各种人物的毁灭，也见证故事的黑帮YS从繁荣走向衰败。",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "bst-review-2",
+          "type": "paragraph",
+          "spoiler": true,
+          "content": [
+            {
+              "type": "text",
+              "text": "这个作品的主题是很明确的，它描述了不同人以不同的方式践行自己的生命的意义。就像一群黑羊，因为不存在上帝赋予的意义，所以只能追求自己认为正确的东西。但从读者的视角，很多角色认为的意义好像都没什么意义，所以更给作品增添了虚无的色彩。比如杰弗里黄的意义是组织的自尊，他为此献上了生命，但我们都会觉得他的牺牲没有必要。又或者谢亮，他的意义是守护重要的人，可这又会让人觉得，为此是否有必要牺牲自己的一生成为自己完全不想成为的龙头。然后结尾也是一样，谢亮费尽心血的YS走向衰败，曾经的繁荣就像一场空，更增强了这种虚无感。\n\n这不禁让人追问，既然这一切看起来都没有意义，那究竟应该追求什么呢？我想应该是追求一种自洽。故事中的正面形象都是那种知行合一的人物，而偏反面角色见土道夫就是那种被别人推着走，推上领袖位置，然后将错就错就接着做的人。中间的过程很突兀，我们不能知道他为什么就接受了这个暴力解放的方案，但见土确实，一手酿造了医院的悲剧，最后也被自己强行解放的人杀死。医院的悲剧是全篇读下来最揪心的部分，我们看到手无寸铁的人们被暴力杀死，虽然这和见土的追求不一致，但见土作为领导者，默许了这样行为的存在，也最终遭到反噬。\n\n然后另一种角色是在寻找自己的意义，比如樱和筱乔，我觉得樱是一个完全在濑户口舒适区的角色，也是全篇读起来比较有趣的片段。而且，濑户口花了很多篇幅描绘她的转变，樱在故事的开头一直是一个旁观者的角色，她通过筱乔，逐渐和世界产生联系，然后慢慢发现自己也可以通过行动去改变世界，最后找到自己的位置。而筱乔则相反，她可能是普通人的写照，她虽然想了解世界，但是行动得却很少，唯一下定决心做的却是一个想也没想清楚的恋爱脑行为，最后被命运推着走。这组对照也表明了作者的观点，行动才是寻找意义的关键。\n\n这个故事的缺点过于明显，Sashenka的设定过于bug，以至于在中期揭开身份之后神秘感全无。然后复活的设定也过于bug，角色死亡的厚重感也被削弱了，虽然我更倾向理解为，这个是路地倾向于让读者看到的结局。而且角色写得虽然多，但是刻画得好的让人喜欢的很少。除了描写暴力场景外，也没什么让人有感触的场景和描写。",
+              "marks": []
+            }
+          ]
+        }
+      ],
+      "notes": [
+        {
+          "id": "bst-quote-black-sheep",
+          "kind": "quote",
+          "title": "",
+          "spoiler": false,
+          "body": [
+            {
+              "id": "bst-quote-black-sheep-body",
+              "type": "paragraph",
+              "spoiler": false,
+              "content": [
+                {
+                  "type": "text",
+                  "text": "気楽に行こうぜ、どうせおれたちは黒い羊だ。誰に導かれることもなく、群れることもなく、罰を与えられることもない……",
+                  "marks": []
+                }
+              ]
+            }
+          ],
+          "source": {
+            "title": "BLACK SHEEP TOWN"
+          },
+          "commentary": []
+        },
+        {
+          "id": "bst-quote-self-discovery",
+          "kind": "quote",
+          "title": "",
+          "spoiler": false,
+          "body": [
+            {
+              "id": "bst-quote-self-discovery-body",
+              "type": "paragraph",
+              "spoiler": false,
+              "content": [
+                {
+                  "type": "text",
+                  "text": "「筱喬と違って、私は自分のことが知りたい。私は何者なのか。何が出来るのか。この空を飛ぶ能力は使い道があるのか。この人の人生に何か目的があるのか。 …… だから、良いと思ったらなんでもクビを突っ込むし、すぐ実行することにしてるんです。しないと忘れちゃうかもしれないし、飽きちゃうかもしれないから。 …… ここまでやって飽きちゃったら最低でしょう? 私それはいやなんですよね一。カッコつけたがりだから」",
+                  "marks": []
+                }
+              ]
+            }
+          ],
+          "source": {
+            "title": "BLACK SHEEP TOWN"
+          },
+          "commentary": []
+        }
+      ],
+      "visibility": "public",
+      "kind": "game",
+      "status": "completed",
+      "platforms": [
+        "Windows"
+      ],
+      "releasedAt": "2022-09-15",
+      "caseColor": "#ffffff",
+      "discColor": "#f0e6b2",
+      "stylizedCoverAssetId": "image-acfd0fd1-685",
+      "originalImageAssetId": "image-d30a01f2-535",
+      "originalImageSpoiler": false,
+      "originalImages": [
+        {
+          "assetId": "image-d30a01f2-535",
+          "spoiler": false,
+          "fit": "cover",
+          "focusX": 15,
+          "focusY": 50
+        },
+        {
+          "assetId": "image-572862ba-616",
+          "spoiler": false,
+          "fit": "cover",
+          "focusX": 50,
+          "focusY": 50
+        }
+      ]
     }
   ],
   "shelf": {
@@ -1846,8 +1991,8 @@
             "itemIds": [
               "game-2",
               "game-3",
-              "game-4",
-              "game-swan-song"
+              "game-swan-song",
+              "game-black-sheep-town"
             ]
           }
         ]
