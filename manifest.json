@@ -93,6 +93,27 @@
       "height": 1000,
       "alt": "屏幕截图 2026-11-16 232157.png",
       "source": ""
+    },
+    "image-83673803-c04": {
+      "path": "assets/image-83673803-c04-3e891e2fccb1865e.webp",
+      "width": 1200,
+      "height": 678,
+      "alt": "hirahira_hihiru_feature.webp",
+      "source": ""
+    },
+    "image-612cf9d8-258": {
+      "path": "assets/image-612cf9d8-258-10fa9e6b31bb6738.webp",
+      "width": 1600,
+      "height": 900,
+      "alt": "ss_b485fa8435ece1afae6591112337a1c64f167679.1920x1080.jpg",
+      "source": ""
+    },
+    "image-3576256e-9f3": {
+      "path": "assets/image-3576256e-9f3-0b8c1d435b3620ed.webp",
+      "width": 474,
+      "height": 266,
+      "alt": "OIP (2).webp",
+      "source": ""
     }
   },
   "items": [
@@ -1901,6 +1922,118 @@
           "focusY": 50
         }
       ]
+    },
+    {
+      "id": "game-hira-hira-hihiru",
+      "title": "轻蛾 ヒラヒラヒヒル",
+      "creators": [
+        "BA-KU",
+        "濑户口廉也"
+      ],
+      "tags": [
+        "AVG",
+        "群像剧",
+        "多主控",
+        "大正",
+        "医疗"
+      ],
+      "rating": 4.97,
+      "recordedAt": "2026-11-27",
+      "completedAt": "2025-05-18",
+      "summary": "一个令人心碎但是很美好的故事",
+      "review": [
+        {
+          "id": "hihiru-review-intro",
+          "type": "paragraph",
+          "spoiler": false,
+          "content": [
+            {
+              "type": "text",
+              "text": "读这个故事代入感很强，感觉在读很残酷的故事，但又好像稀松平常到每天都在发生一样。它总让我想到死亡，但与风烂病相比，死亡既可怕又温柔。如果像故事中那样，人的身体开始腐烂却仍保留残存的意识，无论对患者还是亲人，都是残酷的。相比之下的死亡，却给人留下了体面的结局。故事正是发生在这样一个世界中，我们通过医生的视角，目睹一个个家庭因疾病分崩离析。然而，我无法责怪故事中的任何人——无论是患者还是他们的家人，他们都是疾病的受害者。读这些故事让人很无力，也很绝望，作者总用稀松平常的文字描述悲惨的现实。",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "hihiru-review-spoilers",
+          "type": "paragraph",
+          "spoiler": true,
+          "content": [
+            {
+              "type": "text",
+              "text": "随着故事的发展，我对风烂症的认知逐渐提升，也从一开始的恐惧，变得理解，最后接纳。我逐渐意识到风烂症患者也是普通人。可怕的只是疾病本身，而非患病的人。患者们同样拥有烦恼、喜好和厌恶的事物，他们与普通人一样生活着。我特别喜欢医生在病栋生活的一段的处理方式：在病栋中，背景音乐总是轻松愉快的，但当主角与外界接触时，画面转为灰黄色调，欢快的音乐戛然而止。原来风烂症患者的生活，也是这样温暖的。可能世界上的很多事情都是这样，当它还是未知的时候，我都会本能地感到恐惧，可是随着理解的加深，也会发现，它也是很平常的，是没必要恐惧的。\n\n明子线的结局我很喜欢，有一种认清真相却依然热爱生活的勇敢的感觉。这个结局细想的话，美好得很不真实，比如明子的病突然有了反转，又或者武雄老家对风烂症的接纳程度很高也是很反直觉的，直觉上而言，乡下对疾病的接纳度都是更低的，作者这样的设计有点过于美好。但看了这么多悲剧，我真的很想要一个美好的结局。所以读到这个结局的时候，我就和旁边的衣川一样只想哭，脑子里只有真好呐，我可能是完全代入了衣川，为朋友的幸福祝福的同时，也会幻想如果自己当时能有勇气救下美代，是不是自己的故事也能有不同。\n\n而医生线的结局，也给故事画上了一个很圆满的结局，这个世界是残酷的，但是也有人怀着奉献的精神，踏上征程，为别人带去温柔。\n\n最后私心贴一张辻菊，是我这个游戏最喜欢的女角色。虽然是配角，但喜欢这种认真生活，有自己的事业和热爱的女角色。和她一起出门总让我很安心（划掉）。",
+              "marks": []
+            }
+          ]
+        }
+      ],
+      "notes": [
+        {
+          "id": "hihiru-quote-doctor",
+          "kind": "quote",
+          "title": "",
+          "spoiler": false,
+          "body": [
+            {
+              "id": "hihiru-quote-doctor-body",
+              "type": "paragraph",
+              "spoiler": false,
+              "content": [
+                {
+                  "type": "text",
+                  "text": "私は、一緒に泣いたり笑ったりしてくれる医者の方が信用出来るな",
+                  "marks": []
+                }
+              ]
+            }
+          ],
+          "source": {
+            "title": "轻蛾 ヒラヒラヒヒル"
+          },
+          "commentary": [
+            {
+              "id": "hihiru-quote-doctor-commentary",
+              "type": "paragraph",
+              "spoiler": false,
+              "content": [
+                {
+                  "type": "text",
+                  "text": "背景是医生很纠结自己是不是应该区别对待患者的时候，辻菊这样说:“我觉得会一起笑一起哭的医生更值得信赖。”为什么这么好!",
+                  "marks": []
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "visibility": "public",
+      "kind": "game",
+      "status": "planned",
+      "platforms": [
+        "Windows"
+      ],
+      "releasedAt": "2023-11-16",
+      "caseColor": "#c7d9e6",
+      "discColor": "#cedcc7",
+      "stylizedCoverAssetId": "image-83673803-c04",
+      "originalImageAssetId": "image-612cf9d8-258",
+      "originalImageSpoiler": false,
+      "originalImages": [
+        {
+          "assetId": "image-612cf9d8-258",
+          "spoiler": false,
+          "fit": "cover",
+          "focusX": 67,
+          "focusY": 47
+        },
+        {
+          "assetId": "image-3576256e-9f3",
+          "spoiler": false,
+          "fit": "cover",
+          "focusX": 26,
+          "focusY": 50
+        }
+      ]
     }
   ],
   "shelf": {
@@ -1990,9 +2123,9 @@
             "gap": 17,
             "itemIds": [
               "game-2",
-              "game-3",
               "game-swan-song",
-              "game-black-sheep-town"
+              "game-black-sheep-town",
+              "game-hira-hira-hihiru"
             ]
           }
         ]
