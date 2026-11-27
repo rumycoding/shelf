@@ -10,34 +10,6 @@
     "defaultSort": "recordedAt"
   },
   "assets": {
-    "decor-cat": {
-      "path": "assets/decor-cat.png",
-      "width": 446,
-      "height": 700,
-      "alt": "原创书架摆件",
-      "source": "本站原创生成示例，不是实际作品封面"
-    },
-    "decor-cactus": {
-      "path": "assets/decor-cactus.png",
-      "width": 421,
-      "height": 719,
-      "alt": "原创书架摆件",
-      "source": "本站原创生成示例，不是实际作品封面"
-    },
-    "decor-candle": {
-      "path": "assets/decor-candle.png",
-      "width": 359,
-      "height": 456,
-      "alt": "原创书架摆件",
-      "source": "本站原创生成示例，不是实际作品封面"
-    },
-    "decor-plant": {
-      "path": "assets/decor-plant.png",
-      "width": 635,
-      "height": 759,
-      "alt": "原创书架摆件",
-      "source": "本站原创生成示例，不是实际作品封面"
-    },
     "cover-book": {
       "path": "assets/cover-book.png",
       "width": 1024,
@@ -57,13 +29,6 @@
       "width": 640,
       "height": 476,
       "alt": "v2-0ababef11eb29544c86c0cf2bd2fa84f_1440w.jpg",
-      "source": ""
-    },
-    "image-8e7b6d04-f98": {
-      "path": "assets/image-8e7b6d04-f98-379268da75c3b0f4.webp",
-      "width": 1024,
-      "height": 1024,
-      "alt": "c-gray-snow-back-view.png",
       "source": ""
     },
     "image-bbcd7e57-b91": {
@@ -114,6 +79,121 @@
       "height": 266,
       "alt": "OIP (2).webp",
       "source": ""
+    },
+    "cover-little-busters": {
+      "path": "assets/cover-little-busters-105b469d65ddec28.webp",
+      "width": 300,
+      "height": 441,
+      "alt": "小小克星 Little Busters! 真实游戏封面",
+      "source": "Key 游戏封面；来源：https://www.douban.com/game/11528011/；https://img2.doubanio.com/lpic/s28944631.jpg"
+    },
+    "image-ec4c92a5-cde": {
+      "path": "assets/image-ec4c92a5-cde-d996007a7b5212e9.webp",
+      "width": 1440,
+      "height": 1080,
+      "alt": "scr46a.png",
+      "source": ""
+    },
+    "image-db6c1066-e37": {
+      "path": "assets/image-db6c1066-e37-59a9b6ae7a8a997c.webp",
+      "width": 825,
+      "height": 411,
+      "alt": "屏幕截图 2026-11-27 193316.png",
+      "source": ""
+    },
+    "image-e11067f7-480": {
+      "path": "assets/image-e11067f7-480-86569466205db568.webp",
+      "width": 651,
+      "height": 443,
+      "alt": "12ffb181-24d2-47da-9417-a0a3ef2d5c05.jpg",
+      "source": ""
+    },
+    "cover-paper-moon-sticker-a": {
+      "path": "assets/cover-paper-moon-sticker-a-95f9ee73aece67d1.webp",
+      "width": 1024,
+      "height": 1024,
+      "alt": "纸之月 · 青灰纸币组成的新月贴纸",
+      "source": "原创 AI 生成的透明封面贴纸，使用 gpt_image_2_reference.py 生成并本地去底；非出版物原封面。"
+    },
+    "cover-shigatsu-steam": {
+      "path": "assets/cover-shigatsu-steam-fffd36bc9f670abe.webp",
+      "width": 600,
+      "height": 900,
+      "alt": "祀月夭花～四月八日～Steam 重制版官方竖版封面",
+      "source": "New++；Steam 重制版官方宣传封面，非原版封面；https://store.steampowered.com/app/3235670/；https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3235670/1496215773d6dfa07426df467e5d440491a94343/library_capsule_schinese_2x.jpg"
+    },
+    "scene-shigatsu-steam-1": {
+      "path": "assets/scene-shigatsu-steam-1-fc1cf546b74c7e6c.webp",
+      "width": 1600,
+      "height": 900,
+      "alt": "Steam 重制版官方宣传插图：两位角色依偎",
+      "source": "New++；《祀月夭花～四月八日～》Steam 重制版官方宣传插图，非原版截图；https://store.steampowered.com/app/3235670/；https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3235670/ss_0b363b4c5a2b23f4265af9db011bc8fdce44a866.1920x1080.jpg"
+    },
+    "scene-shigatsu-steam-3": {
+      "path": "assets/scene-shigatsu-steam-3-7dbeb1945f004145.webp",
+      "width": 1600,
+      "height": 900,
+      "alt": "Steam 重制版官方宣传插图：少女在铁网前回眸",
+      "source": "New++；《祀月夭花～四月八日～》Steam 重制版官方宣传插图，非原版截图；https://store.steampowered.com/app/3235670/；https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3235670/ss_e24854cfb3bf68342eeb60f9099711ecf06b6b59.1920x1080.jpg"
+    },
+    "decor-sunday-simple-a": {
+      "path": "assets/decor-sunday-simple-a-bf4acaef16560478.webp",
+      "width": 736,
+      "height": 992,
+      "alt": "星期日毛绒玩偶，简约 A 款",
+      "source": "AI 生成摆件；使用 gpt_image_2_reference.py，参考现有书架摆件风格，用户选定简约 A 款"
+    },
+    "decor-piano-simple-a": {
+      "path": "assets/decor-piano-simple-a-aligned-closed-c85cbc4e9c8f0415.webp",
+      "width": 957,
+      "height": 872,
+      "alt": "钢琴八音盒 A · 奶油三角琴",
+      "source": "AI-generated bookshelf ornament; approved front closed-lid piano; locally aligned shared-body pair on matching 957x872 canvases; default closed lid; lossless display; 7 white and 5 black keys in 2+3 groups",
+      "decorationVariants": [
+        "piano-simple-a-front-open"
+      ]
+    },
+    "decor-panda-simple-c": {
+      "path": "assets/decor-panda-simple-c-e9074afce2f97a9a.webp",
+      "width": 972,
+      "height": 563,
+      "alt": "熊猫抱枕 C · 趴趴长枕",
+      "source": "AI-generated bookshelf ornament; selected option C; simple Sunday A illustration style"
+    },
+    "decor-koala-simple-c": {
+      "path": "assets/decor-koala-simple-c-a181da6c51799613.webp",
+      "width": 916,
+      "height": 881,
+      "alt": "考拉手办 C · 闭眼小憩",
+      "source": "AI-generated bookshelf ornament; selected option C; simple Sunday A illustration style"
+    },
+    "decor-christmas-tree-simple-a": {
+      "path": "assets/decor-christmas-tree-simple-a-d5051cdfbaf6c402.webp",
+      "width": 631,
+      "height": 999,
+      "alt": "迷你圣诞树 A · 奶油星盆栽",
+      "source": "AI-generated bookshelf ornament; selected option A; simple Sunday A illustration style"
+    },
+    "decor-snowglobe-simple-c": {
+      "path": "assets/decor-snowglobe-simple-c-20a3b33792f24faa.webp",
+      "width": 691,
+      "height": 935,
+      "alt": "雪人水晶球 C · 绿帽红底",
+      "source": "AI-generated bookshelf ornament; selected option C; simple Sunday A illustration style"
+    },
+    "decor-christmas-wreath-simple-a": {
+      "path": "assets/decor-christmas-wreath-simple-a-c003c5c0587c9add.webp",
+      "width": 740,
+      "height": 994,
+      "alt": "带支架花环 A · 红结木架",
+      "source": "AI-generated bookshelf ornament; selected option A; simple Sunday A illustration style"
+    },
+    "piano-simple-a-front-open": {
+      "path": "assets/piano-simple-a-front-open-aligned-open-629c7d1dc3d79c6d.webp",
+      "width": 957,
+      "height": 872,
+      "alt": "奶油三角琴 · 正面开盖",
+      "source": "AI-generated bookshelf ornament; approved front open-lid artwork; locally composited lid with the closed-view shared body on matching 957x872 canvases; alternate form for decor-piano-simple-a; lossless display"
     }
   },
   "items": [
@@ -1770,15 +1850,17 @@
         }
       ],
       "visibility": "public",
+      "coverFocusX": 100,
+      "coverFocusY": 50,
       "kind": "game",
       "status": "completed",
       "platforms": [
         "PC"
       ],
       "releasedAt": "2005-07-29",
-      "caseColor": "#0c0d0d",
+      "caseColor": "#000000",
       "discColor": "#aebfcb",
-      "stylizedCoverAssetId": "image-8e7b6d04-f98",
+      "stylizedCoverAssetId": "image-e11067f7-480",
       "originalImageAssetId": "image-ba4e447f-562",
       "originalImageSpoiler": false,
       "originalImages": [
@@ -1925,7 +2007,7 @@
     },
     {
       "id": "game-hira-hira-hihiru",
-      "title": "轻蛾 ヒラヒラヒヒル",
+      "title": "ヒラヒラヒヒル",
       "creators": [
         "BA-KU",
         "濑户口廉也"
@@ -2008,7 +2090,7 @@
       ],
       "visibility": "public",
       "kind": "game",
-      "status": "planned",
+      "status": "completed",
       "platforms": [
         "Windows"
       ],
@@ -2034,6 +2116,205 @@
           "focusY": 50
         }
       ]
+    },
+    {
+      "id": "game-little-busters",
+      "title": "Little Busters!",
+      "creators": [
+        "Key"
+      ],
+      "tags": [
+        "AVG",
+        "校园",
+        "友情",
+        "成长"
+      ],
+      "rating": 4.5,
+      "recordedAt": "2026-11-27",
+      "completedAt": "2024-01-04",
+      "summary": "爱和成长的故事",
+      "review": [
+        {
+          "id": "lb-review-intro",
+          "type": "paragraph",
+          "spoiler": false,
+          "content": [
+            {
+              "type": "text",
+              "text": "前记\n\n「私は私であり、そして私はここにいることを証明し続けるため、感想文を書くことにした。」（我为了持续证明我在这里，决定写感想）（→其实是闲的）（→其实是因为lb涉及人生很多的话题，边写感想边整理一下自己对各种问题的看法）（→大量胡乱写&不相关感想）\n\n正文\n\n一开始读这个故事就被恭介这个角色吸引，因为他总是有各种各样的想法，又很快地付诸实践，跟着这样一个角色，总有有趣的事情发生: 比如毫无道理的任务，或者奇怪的游戏。他毫无疑问得是little busters的中心。而故事的主线就是，恭介想要打棒球，所以想重新集结little busters（现在是棒球队名），故事的日常就围绕着成员募集和棒球训练展开了。而关于为什么要打棒球，恭介是这样表述的:\n\n“我为了持续证明我在这里，决定打棒球！”这听起来好像很有道理，又没有道理。我们想要被社会接受，所以顺应社会潮流做出选择，但却感觉自我也被淹没在做出同样选择的人群之中。保持自我说起来简单，只要做自己觉得最重要最喜欢的事，但做起来，却会被现实情况或者他人的意见阻挡，如果立场不够坚定就无法坚持，很可能就随波逐流成为恭介所说的「空っぽの人形」（内心空空如也的人偶）。但在游戏里，现实阻挡消失了，我期待着跟随恭介“任性”一回。",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "lb-review-spoilers",
+          "type": "paragraph",
+          "spoiler": true,
+          "content": [
+            {
+              "type": "text",
+              "text": "Komari线\n\n随着故事的展开，各个女主角也登场了。最先读的Komari线，这条线总体风格清新可爱。Komari的幸福理论非常简单，只要给别人带去快乐，自己也会感到快乐，读故事的我也被她的快乐感染。但是，在一起看流星的美丽夏夜，她的眼底却闪过一抹悲伤。而在见到一只无辜猫猫的死，这份心底悲伤彻底被引出:它来自Komari最爱的哥哥的死亡。\n\n想起自己很小的时候第一次在故事书里知道“死”这个概念时，也是哭着去找我妈问她怎样才能让故事里的角色重新回来，我那天大概是没有得到答案。逐渐长大，经历家里长辈的死，我才渐渐明白，这个问题是没有答案的，人面对死亡是无力的，生相对于死只是流星划过的瞬间。衰老和死亡，是生命中一切悲伤的来源，但正像Komari线里，即使我们可以短暂地逃离死亡，死亡也会在某个时刻突然出现，把我引向崩溃。而唯一的办法是接受，接受必然的某天面对自己爱的人的死，和自己的死；而也正因为生命的有限，才变得珍贵，才更需要将自己的生命花在寻找美好的事物之上。\n\n来谷线\n\n来谷线前半段的日常非常欢乐，看四个笨蛋帮理树一起lovelove hunters大作战真的很开心。特别是烟花作战那边，剧情真的很欢乐，但到来谷的反应这边，一下就正经起来了，前后对比我觉得处理得很好。来谷真的很符合（我脑海中的）阿斯伯格形象，高智力&情感缺失。特别明显地就体现在烟花那一段，她的第一反应是应该和别的成员一起看，不理解为什么要和她看，然后她的回应是「ようやく形ばかりの「楽」にきつくことが出来たと思う」（我想我渐渐有点能够体会到象征性的快乐了），首先这句话就很长，一般人情感很强烈的时候，说话都是很短的，比如会说「楽しかった!」；其次句尾还加了「と思う」，她说这句话的确定性就减少了；最后，她体会到的快乐只有模模糊糊的，形式上的，若有若无的情感。但虽然很少，这份感情也是确实存在的。\n\n所以之后的故事走向就可以预料了，来谷虽然对和他人的恋爱抱有好奇和期待，但很快就想逃避: 她开始许愿把这件事遗忘，时间也被终止。还有一个细节是来谷说天晴了出去date，所以时间被永远停在了雨天，应该是她在逃避情感的加深。而这样的主要原因是她恐惧自己无法回应理树的情感，所以希望发生的事就像一场梦一样被遗忘。这一段展现了阿斯恋爱中的一种矛盾的状态，想要逃避，又害怕失去，而结尾停留在美丽的遗憾中。\n\n美鱼线\n\n美鱼刚登场的时候我就挺喜欢的，因为她的声音很好听，很有我向往的文学少女气质。作者也借这个很文艺的故事，探讨了一些哲学问题。关于“我”是谁，作者给出的回答是，“我”是记忆的集合。所以当所有人的记忆被修改时，美鱼就被美鸟替代了，而恭介也无法认可美鱼变了个人，因为不符合他的记忆。然而记忆又是不可靠的，我们很容易遗忘一些不重要的事实，记忆也可能被他人强加的虚假的事实篡改。好在人除了有记忆，还有思考的能力，记忆虽然是不可靠的，但在被篡改的或是虚假的记忆中就可能可以找到矛盾之处，来修正错误的记忆。所以，“我”除了是我的回忆，还是我的身体（最主要是脑），两者相辅相成，身体是回忆的基础，回忆（经历）改造身体。\n\n美鱼渴望孤独，我想大概来源于她敏感自闭的性格。她对他人的恶意很敏感，所以她总是撑着伞，来隐蔽她没有影子的事实，而美鸟对此的评价是，根本没人会关注到这件事，因为都会理所当然地觉得人有影子。美鱼无法适应社会，不想忘记重要的事，不想再犯下错误，想让心爱的美鸟不再消失，想处在时间停滞的近乎永恒的状态，而这一切指向的是孤独（我觉得是死亡，所以美鱼线结尾的地方想自杀）。但我觉得没有人真正渴望孤独，美鱼更多地是出于自我保护，她害怕被他人夺走重要之物（因为治病后美鸟被遗忘了），她觉得只有孤独，才能保证自己不受影响，才能是一个完整的人。我可以理解她对孤独的渴望: 孤独让人可以沉浸于自己的世界，不需要注意空気，不需要向他人妥协，可以完全地做自己喜欢的事情，还可以专注于自我完善（规划未来&体会内心情绪），对内向的人来说，没有比自己一个人待着更快乐的事了。但从自我完善的角度，他人是必要的: 人从和他人的接触中认识自己，认识到自己是有极限的，在和他人的比较中发现自己的长处，在和他人交流中完善自己的想法，在人际交往中感受到自己的特殊性，还有幸福（比如Komari线）。所以，就像美鸟说的一样，美鱼渴望的并不是孤独，而是自我的完整，其中也包含和理树（lb成员们）交往的渴望。\n\n那么，和他人接触是否会影响自我的完整性呢。理树说无论我们如何接触，人都是孤独的，绝对不会互相交融。我想任何成熟的人际关系只是自我的一部分，自我的存在永远是先于人际关系，我们不能用关系定义自我（但童年期却可以用亲子关系定义个体，因为这种关系并不成熟，且关系的存在先于自我的存在）。所以自我的完整性并不会受人际关系影响。用樱之诗的说法就是，他人之于我只是我的世界的投影，投影并不影响我的主观世界的完整性。\n\n二周目快乐日常\n\n（以下含大量refrain剧透）\n\n打二周目的时候挑了自己觉得最搞笑的剧情再打了一遍，沉迷打棒球和战斗系统。战斗系统一直玩还会有奇怪的角色加入，打赢还会获得最强齐藤面具（恭介为了我的快乐生活真的大费心思我哭死）。还喜欢看各种无厘头段子，比如铃和佐佐美（是ささこ还是さしみ来着）的战斗剧情，就是轻松欢乐的校园喜剧。我还挺喜欢佐佐美的，虽然她表面很傲娇，二周目有一段剧情写她把手套给铃打比赛（很有反差萌）。\n\n二周目还增加了谦吾救古式的剧情，古式因为身体受伤，无法继续视作生命的弓道，所以选择了自杀。在二周目剧情里，谦吾救了跳楼的古式并受伤了。当时玩二周目的过程感觉有点假，但也有点浪漫。但从Refrain回来感觉这段剧情全是刀子，救古式的剧情在现实里并不存在（毕竟就算谦吾再厉害也不可能跳楼只崴了手吧）。Refrain里面暗示得很明显，谦吾棒球比赛输是因为看到了古式，被影响了判断，所以古式在那个场合出现是不合理的，说明她已经死了。而剧情里还有一段古式问铃谦吾喜欢什么，谦吾希望铃回答读书，但铃回答了剑道，古式对此感到失望。现在想来，就是古式问谦吾他除了剑道还喜欢做什么，但是谦吾除了剑道什么也没有，为了安慰古式只能编了读书。所以谦吾对古式的安慰是失败的。但只有在梦境的世界里，谦吾可以直接跳下楼就下古式，了却了心中的遗憾。失去剑道的谦吾每天活得像个快乐笨蛋，想来背后的原因，是为了向古式证明人可以做很多事，没必要执着于一件事。\n\n人生很短又很长，短在只做一件事可能也做不好，长在可以做很多很多的事（也可以样样都做不好）。只做好一件事的人生确实浪漫，但做很多事的人生胜在经历的丰富（三分钟热度选手表示很多事情只有刚做才快乐，做久了就枯燥了）。无论如何都是一种体验，没有哪件事做不好就完了。我只能看到眼前的事，觉得它是天大的事。最近看书看到一个很有趣的观点，如果我对一件事很执着但又无法做到，我就可以假设我自杀了，但是受上帝眷顾又活了，重新开启的人生就没有必要执着于过去人生的想法。\n\n二周目故事中还有一段代入很强的剧情是，理树第二天要参加棒球比赛，但还没想好阵容，苦思冥想的时候被恭介抓去排练人偶剧，而最后发现人偶剧并无参演的机会，这一切功夫都是白费。即使只是在游戏中，我竟也产生了:明天可是要比赛了，不好好准备，现在来排练人偶剧真的好吗，这样的想法。但一会儿便意识到了自己的荒唐，我的这个想法出于对无法准备好第二天比赛的恐惧，但这只是在游戏中，且这场棒球比赛并不为了什么目的，只是为了经历，输赢并不重要。可能生活中的我也总是活在对未来的恐惧中，恐惧驱使着我一路升学工作，因为我害怕生活陷入一种不符合社会时钟的不可控状态。但长期生活在恐惧之中，我对快乐的体验也变得不敏感了，甚至在应该快乐的时候，恐惧也伴随而来（比如玩游戏的时候也会产生浪费时间的恐惧）。恭介用人偶剧告诉了我，快乐可以是没有任何意义的，恐惧没有必要，希望我也能解构生活中的恐惧来源，逐步走向快乐驱动的道路。\n\n铃线\n\n铃线剧情之后，铃走向了崩溃，理树也失去了铃。其实一直比较困惑理树为什么会选择私奔，虽然私奔让铃摆脱了被恭介的“控制”，但依然没有帮助铃成为一个独立的人。只是让她逃避了面对成长中的焦虑痛苦，滑向舒适。\n\n在私奔后，理树和铃的关系是不对等的，理树之于铃更像母亲之于孩子，他无条件地帮铃承担了生活上的一切困难，包括家务和生计。而理树盲目地相信自己的力量，他觉得自己可以同时承担两个人的问题，但没有意识到自己不够强大；此外，他没有相信铃作为一个人成长的潜能，选择不与铃沟通生活上的问题，即使在自己濒临崩溃的时候，也没有把问题展现给铃。理树的问题在于他没有把铃当做一个人，只是做了他觉得对铃好的事情，且觉得这是爱的表现，但其实他只是成为了恭介一样的控制者。只有在最后的时刻，铃开始反抗理树，因为想要的东西不被给予，她也无法承受被她所依赖的人的背叛，最终走向崩溃。\n\n我读的过程中也在期待两个人一同克服困难的剧情，但这并不是剧情走向。\n\nRefrain\n\nRefrain的开始意味着美好过去的结束，恭介对帮助铃和理树成长的主线失去了兴趣，铃也因为上一周目的背叛而失去相信他人的能力。曾经被建立的友谊都被重置了，little busters也不复存在。破碎的背后也有不变的事物，就是理树对lb成员的爱。\n\nRefrain中理树的爱明显比铃线更有建设性，不是帮助铃逃避问题，而是努力让她恢复正常的社交。面对暴走的真人，理树也帮助他恢复理智。面对害怕再次走入歧途的谦吾，理树也向他证明了自己的勇气。此外，理树也拥有了相信和爱的能力，所以和谦吾的比赛中，当铃要求参赛的时候理树同意了（相比之下，铃线的理树并没有信任铃）。最后，理树也成功地把一直憧憬的恭介带回了little busters，实现了little busters的重新集结，但也最终迎来了世界残酷的真相。\n\n虽然结局很套路，但是回顾整个故事依然很感人。这是一个关于爱和成长的故事。这个温暖美好的梦的世界来自恭介真人谦吾和别的lb成员的爱。他们帮助理树在一遍遍地轮回中，认识了死亡、孤独，认识自己的能力，接受失去，获得勇气，学会爱，最终能够回馈他人的爱，并接受生命的残酷。这也是为什么这个故事能够打动我，因为它和我的成长历程很类似: 我们的童年就像梦世界充满美好，但我们终有一天要和童年告别，挣扎着成为一个社会人，面对生活的种种烦扰，面对一个不那么美好的世界，面对和亲人朋友的别离，面对病痛，面对死亡。成长的过程伴随着痛苦，可是即便是这样，我也依然想要拥有去认清世界、去成为自己、去爱的勇气。\n\n再见了，Little Busters!\n\n一点遗憾\n\nRefrain的告别段确实煽情催泪，但对同为主角的铃的塑造明显是不合格的。告别段真人谦吾恭介都只和理树告别了，好像铃不存在于那个空间。故事也极力塑造铃好像看不懂剧情的发展，一个人成为这场“别人的告别”的旁观者，即使她也是little busters的一员。我觉得即便是孩童，面对哥哥、朋友的离开也不会毫无反应，更何况一个高中生，铃的表现让告别段的体验大打折扣。虽然作者企图在铃线弥补这个缺憾，但弥补得也很敷衍。如果能在故事的高潮处补足对铃成长的塑造，我可能会更喜欢这个故事。但遗憾的是，即使故事的最后，铃也不被告知世界的真相，从头到尾都是故事的局外人。",
+              "marks": []
+            }
+          ]
+        }
+      ],
+      "notes": [],
+      "visibility": "public",
+      "kind": "game",
+      "status": "completed",
+      "platforms": [
+        "PC"
+      ],
+      "releasedAt": "2007-07-27",
+      "caseColor": "#832a21",
+      "discColor": "#e6dfbf",
+      "stylizedCoverAssetId": "cover-little-busters",
+      "originalImageAssetId": "image-ec4c92a5-cde",
+      "originalImageSpoiler": false,
+      "originalImages": [
+        {
+          "assetId": "image-ec4c92a5-cde",
+          "spoiler": false,
+          "fit": "cover",
+          "focusX": 50,
+          "focusY": 50
+        },
+        {
+          "assetId": "image-db6c1066-e37",
+          "spoiler": false,
+          "fit": "cover",
+          "focusX": 50,
+          "focusY": 50
+        }
+      ]
+    },
+    {
+      "id": "book-paper-moon",
+      "title": "纸之月",
+      "creators": [
+        "角田光代"
+      ],
+      "tags": [
+        "小说",
+        "日本文学",
+        "女性",
+        "自我追寻"
+      ],
+      "rating": 4.6,
+      "recordedAt": "2026-11-27",
+      "completedAt": "2024-06-05",
+      "summary": "对自我的追寻",
+      "review": [
+        {
+          "id": "paper-moon-review-intro",
+          "type": "paragraph",
+          "spoiler": false,
+          "content": [
+            {
+              "type": "text",
+              "text": "读这本小说一直有一种心悬着的感觉，特别是事情接近败露的部分，总是翻几页就不敢再往下看，即便一开始就知道结局。角田光代的角色塑造真的很强，梨花好像是一个非常普通的就存在于现实中的人，她像所有人一样，也曾思考过自己的存在，也曾怀疑过这不断重复的每一天是否值得度过，也曾努力想做出改变，而阅读的过程中，梨花与我重合了。金钱、欲望、犯罪、婚姻，小说涉及种种话题，我只能将自己粗浅的理解记录于此。",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "paper-moon-review-spoilers",
+          "type": "paragraph",
+          "spoiler": true,
+          "content": [
+            {
+              "type": "text",
+              "text": "为什么梨花会走到这一步？在别人眼里，梨花是生活奢侈、包养小白脸，对金钱的贪欲才促成了这场悲剧。我读完她的故事，却会觉得她不是这样的人，可是她的行为又似乎符合别人眼中的看法。她的心理像是一副充满细节的画，但远看只能看到别人眼中概括的部分，但细看却能看到很多似是而非的部分。我更认可这个结局是由种种偶然导致的。之所以说是偶然，是因为我觉得梨花身上导致悲剧的特质并不比别人更特殊，这种特质存在于每个人身上。\n\n先从外因说起，一部分外因来自梨花的丈夫。在梨花面前，丈夫始终想要强调自己的优越感，而衡量标准是金钱。我并不觉得梨花在向丈夫较劲，但这在她心中种下了一颗种子，没钱＝非自由，只有拥有足够的金钱，她才可能做自己想做的事。而另一部分外因来源于光太，光太需要钱，而梨花想帮助她。\n\n再说内因，主要是源于梨花自我价值感的丧失。对每个个体而言，自我的体验是特殊的，但当个体被某种符号概括的时候，这种特殊性就被抹除了，就会形成一种落差。对于梨花来说，当她成为信用卡公司职员或者家庭主妇时，就会有一种对自我的怀疑，关于自我存在价值的质询。\n而我想丈夫的存在是加剧了这种价值感的丧失，丈夫正文时刻提醒着梨花，在夫妻两人之间他是更有价值的一个。他也没能看到梨花的独特性，没能去尊重和爱梨花，他对梨花更像是对他的所有品。所以当梨花因想备孕向丈夫提出性邀请，就被拒绝了，原因是丈夫没想到梨花竟然是这种不知羞耻的女人。丈夫的言下之意是，“物品”怎么能有自己的意识，岂能你说怎样就怎样。\n\n但从光太身上，梨花获得了自我的价值感。这来源于光太对梨花的崇拜，这让梨花再次觉得自己是特殊的，自己能够左右别人的，是被人喜爱的。另外，从和光太的交合中，梨花获得了自我原始的体验，排除了她的一切身份，那一刻她只是她自己。我想这就是梨花那天早晨体会到的万能感，那是对自我价值的重新确认，那一刻，她是独一无二、无所不能的。\n\n可是从光太身上的获得的自我价值感说到底还是源自别人，是不可靠的。梨花之后的所做就是为了维持这种价值感，而金钱只是一种手段。美丽才能被光太喜欢，花钱奢侈大度才能被光太崇拜，但是这样的标准是没有明确的下限的，到底花多少钱，变得多美丽，才能维持光太的喜欢和崇拜呢？当然是越多越好。且人的欲望是没有穷尽的，当习惯了高档餐厅、蜜月酒店，只有比之更好更昂贵的东西才能让人满足，而梨花花出去的钱也同她的欲望一样一起膨胀。\n\n和光太一起看烟花的那个晚上，梨花还是相信自己和光太的关系是特殊的，是源于爱情的，而不是像那些女性和包养的情人之间的关系，必须靠金钱维系的。她相信光太的话，相信他们是有未来的，可光太的话又有几分是真心呢？或许曾经，这份爱是真实的，但随着时间流逝，新鲜感褪去，梨花的付出变得理所当然，而光太的崇拜也逐渐被稀释。他们之间的关系已与普通的包养关系没有多少区别，仅靠金钱维系。\n\n来源于外部，建立于虚空之上的价值感，最终还是会回到虚空。梨花耗尽心力紧紧抓住的自我价值好像只是一场幻觉，等梦醒来，她才发现自己的手里其实空无一物。关上书页我只觉得空虚。作者对人性是悲观的，亲人为金钱反目，爱和崇拜最后只剩下利益。所有曾经以为特殊的都会落入俗套，变成面目可憎的样子，似乎人与人之间只剩下利害和算计。\n\n那么女性如何才能获得自由呢，我想答案还是在于建立多尺度价值感的评判标准，这似乎一直是老生常谈的话题了。将价值感建立于别人的喜爱与认可始终是没有止尽也不可靠的，它应来自于内部，来自于行动本身，来自于对自己的爱和对别人的爱。或许这样我们就能离自由更近一步。",
+              "marks": []
+            }
+          ]
+        }
+      ],
+      "notes": [],
+      "visibility": "public",
+      "kind": "book",
+      "status": "completed",
+      "pageCount": 320,
+      "thicknessMode": "auto",
+      "manualThickness": "regular",
+      "height": "regular",
+      "bodyColor": "#b38d84",
+      "coverAssetId": "cover-paper-moon-sticker-a"
+    },
+    {
+      "id": "game-shigatsu-youka",
+      "title": "死月妖花～四月八日～",
+      "creators": [
+        "New++"
+      ],
+      "tags": [
+        "AVG",
+        "恐怖",
+        "悬疑",
+        "同人",
+        "女性主角"
+      ],
+      "rating": 4.1,
+      "recordedAt": "2026-11-27",
+      "completedAt": "2024-03-18",
+      "summary": "死月妖花",
+      "review": [
+        {
+          "id": "shigatsu-review-intro",
+          "type": "paragraph",
+          "spoiler": false,
+          "content": [
+            {
+              "type": "text",
+              "text": "玩这个作品其实是被全女性主角和据说很好的角色塑造吸引，同时也想看看据称的神作同人作品是什么样。\n\n它确实让我对视觉小说的看法有了变化：我以前玩的更多的是商业作品，就会觉得出色的CG和演出很重要，但这部作品展现了ppt一样的美术风格也能很有张力，更重要的是经过打磨的剧本。我不爱看推理，也不喜欢恐怖故事，好在这个故事的亮点并不在于此。\n\n角色塑造上，这部作品比较女性友好：故事完全围绕三位女主展开，关注点也是在友谊和角色成长上，可以体会到作者确实很用心地刻画女主们，我并不觉得女主是工具人。里面的多位女性角色我都很喜欢，且作品中男性都处在边缘地位，玩完印象深刻的就是女性角色之间的情感：姐妹情、母女情、友情。但是有男凝要素，有下ネタ、不必要的杀必死情节（不过不算主要情节可以跳过）。我一开始觉得这种程度可以接受，但是到感动的剧情氛围都渲染好了，突然开始谈论主角的胸部的时候，我真的觉得被作者创死了，总之这方面只能说比别的日本游戏好一些，但除此之外我还是很推荐这部作品的。\n\n另外，这是我第一部啃的完全无语音的生肉，因为一直靠打游戏学日语，时间长了，我的日语能力就变成更需要通过语音+文字来理解意思了。阅读这部长达两百万字的无语音游戏，一定程度补足了无语音阅读能力，后期基本阅读速度也提升了一些，开始的时候前两三小节可能就读了一小时，到后期基本十分钟可以阅读4k+字。而且本作对啃生肉非常友好：说话的人和指代词都有颜色表示，整个游戏也被分成了很多剧场，每个剧场1k-1w字，也有进度条表示这个剧场有多少字，有的时候读累了，感觉就剩一两千字就咬咬牙读下去了。\n\n除了对日语学习者很友好之外，游戏的系统也挺有意思的：游戏充分利用了非线性叙述的优势；参考系统也补充了主线以外的视角，包含了额外的信息；还有一个杂谈系统，作者安排了一个电子人和我讨论游戏细节，所以没人和我讨论游戏也没关系；还有内置wiki以及剧场总结。可以说服务非常周到。\n\n接下来是剧情相关的感受，剧透分割线\n\n|\n\n|\n\n\\/",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "shigatsu-review-spoilers",
+          "type": "paragraph",
+          "spoiler": true,
+          "content": [
+            {
+              "type": "text",
+              "text": "正篇（咒杀-詫言）\n\n其实刚开始的咒杀篇并不太喜欢，因为觉得推理逻辑牵强，恐怖剧情过多(我真的恐怖苦手)，而且BE来得太突然。但是到明徵篇，故事就有趣多了。我还是不喜欢看恐怖杀人，但比较喜欢看恐怖杀人为什么发生（因为我看恐怖场景真得怂————）。\n\n前面篇章的爆发点在詫言篇的结尾，なつみ知道了因为自己的缘故让荣一郎丧命的事情，向美冬道歉，春花也因为自己的不勇敢向美冬道歉。这条线展现了和前面所有be不同的结局，所有的矛盾在这一瞬间化解，原来一切都这么简单，就像游戏开头里面春花说的那样，只要有人有多一些勇气，就不会造成不可挽回的局面。不过想来，有的时候人有勇气踏上一条疯狂偏执的道路，却没有勇气倾述、理解、原谅。或许建立远比破坏更需要勇气，我们可以很轻易地毁坏一切，但是却没有勇气去接受过去，付出心血去构筑新的未来。明明大家的出发点都是好的，明明很多事情通过沟通理解互相支持都能解决，但往往出于不信或是恐惧，我们会选择毁灭性的操作，可是这个毁灭键，摁下去可能就再也没法复原了。原来只需要多一点点理解，多一点点勇气，一切就会不一样，好像并没有那么难，但当局之人就是没法看到这个选项。\n\n死月篇\n\n死月篇我最喜欢夏菜这个角色的塑造，虽然夏菜这个角色给我一种她年龄不应该有的老成感（？因为她只有十岁），如果设定成和春花差一两岁可能会好点。夏菜的矛盾在于她怨恨杀死妈妈的凶手，但是也恐惧她爸爸可能就是杀害妈妈的凶手，因为这样就会失去家人。在死月二线BE，夏菜为她的矛盾做了决断，她没有听从爸爸的安排，而是选择站在她爸爸的对立面，阻止他继续犯错。我被夏菜的勇敢打动，接受父亲的背叛很难，站到他的对立面更难，而且在夏菜很珍视她的家人的情况下。而作品也把其中的期待和苦涩写得很到位：虽然无数的事实都表明了她的爸爸可能是犯人，夏菜心底依然期待着爸爸是无辜的，这样可以继续逃避在幸福的假象里。但是夏菜直面了至亲之人背叛，还努力把局面引导向她认为幸福的道路上。我觉得最后夏菜和爸爸诀别的那句「例え親不孝者になっちゃても」表达并不只是坚定的决心，还有痛苦、期待落空的绝望（我脑补的配音应该是带着哭腔）。\n\n另外一点很喜欢的是夏菜和五岛的姐妹情（所以配色一样才是亲姐妹！），还有五岛和エリカ的忘年交（所以五岛才是真主角吧！）。\n\nBE之后: 真咒杀篇\n\n结局之后的世界是什么样子？读完一些故事总是让人意犹未尽，想要知道结局之后发生了什么。真咒杀篇做了结局之后的想象，展现了在有些离奇的荒田樱的设定之下，这个世界可能的形态。这一点确实很好地利用了游戏的特性: 如果是小说，就很难在已经结束的故事再续写新的故事，也很难对一个故事写出风格迥异的结局。但游戏就打破了这个限制，它允许作者对一个设定做出充分的想象和探索。另外，对be的续写也一定程度增强了故事的真实感，因为作者叙述的结束并不代表落幕，我看到的悲惨的结局其实是角色要真实面对的“现实”，be之后，她们的故事还在继续进行，好像角色是真实存在一样。\n\n单论具体剧情倒是一般，主要是每根线不同的背景和展开比较有趣，比如五线描写的被象征死亡的樱花所覆盖的世界，还有四线叙述诡计和医学奇迹。\n\n揭秘篇: 伊甸之樱+永劫回归\n\n相比真咒杀篇的有趣展开，揭秘篇的伊甸之樱倒是无聊，读下来叙述比较混乱，最后boss动机也很一般（恋爱脑导致的惨剧!）。还有把糸姫描写成什么都做不了的圣母，最后求主角团注射药的场景真的好搞笑（对不起，放到中国神话里可是千年修行，不至于这么废吧!）。\n\n揭完了荒田樱之谜之后，还剩下另一个谜，那就是这个“世界”为什么存在，又会走向什么样的结局。这就和故事的引路人相关了（一些meta元素，引路人打破第四面墙直接与玩家对话），我一开始以为引路人三日就是作者本人，这是三日创造的世界，三日在向我讲述她创作的故事。但后期揭开了三日的真实面目:游戏主角春花。她不想面对自己杀死了なつみ的现实，而躲在这个永劫的世界里，一遍遍重温曾经的幸福。当春花向我哭诉为什么无法面对现实时，我觉得就像我的一个朋友在向我倾述，我能理解她的痛苦，甚至觉得游戏提供给玩家选项中轻飘飘的几句鼓励都很残酷: 我并不觉得这样的鼓励是有效的。但善良（明明都是刀子！）的作者让梦世界的なつみ出现，和春花做了最后的道别。虽然在我的感想文里这个故事显得很老套，但在前面两百多个小时的故事和有些讨巧的meta元素的加成下，这段的催泪程度能排到生涯前三的水平。\n\n生命存续的过程就是不断的注定的失去，但现在这个时刻仍有我珍惜之物的存在。沉溺于过去意味着无法看到现在。牛奶打翻时，我无法逆转宇宙一切力量的结果，也无法永远为已经打翻的牛奶的哭泣，我只能在思念中，整理好一切，重新回归生活。就像作品里说的一样：「過去を後悔するより未来へ希望を馳せる」。\n\n这个作品称的神作作品够格吗？我觉得是够的，虽然立意说不上新颖，剧情也有过于牵强地方，但作者以并不花哨的词句细腻地描绘了ta的生命体验。同人作品的独特之处就在于作者并不需要去迎合市场，ta只是在创作一个让自己喜爱的世界，而我也被作者对故事的爱所感染。",
+              "marks": []
+            }
+          ]
+        }
+      ],
+      "notes": [],
+      "visibility": "public",
+      "kind": "game",
+      "status": "completed",
+      "platforms": [
+        "Windows"
+      ],
+      "releasedAt": "2019-04-02",
+      "caseColor": "#fbdaf7",
+      "discColor": "#ccbcd8",
+      "stylizedCoverAssetId": "cover-shigatsu-steam",
+      "originalImageAssetId": "scene-shigatsu-steam-1",
+      "originalImageSpoiler": false,
+      "originalImages": [
+        {
+          "assetId": "scene-shigatsu-steam-1",
+          "spoiler": false,
+          "fit": "contain",
+          "focusX": 50,
+          "focusY": 50
+        },
+        {
+          "assetId": "scene-shigatsu-steam-3",
+          "spoiler": false,
+          "fit": "contain",
+          "focusX": 50,
+          "focusY": 50
+        }
+      ],
+      "originalImageLayout": "equal"
     }
   ],
   "shelf": {
@@ -2057,32 +2338,41 @@
             ]
           },
           {
-            "id": "plant-1",
+            "id": "decor-353f4b8a-d6c",
             "kind": "decoration",
-            "x": 855,
-            "presetId": "plant",
-            "scale": 1.2,
+            "x": 800,
+            "assetId": "decor-piano-simple-a",
+            "scale": 1,
+            "verticalOffset": 3,
             "description": ""
           },
           {
-            "id": "group-front-b",
+            "id": "decor-9e7489ad-b12",
+            "kind": "decoration",
+            "x": 665,
+            "assetId": "decor-christmas-wreath-simple-a",
+            "scale": 1.2,
+            "verticalOffset": 6,
+            "description": ""
+          },
+          {
+            "id": "group-paper-moon",
             "kind": "group",
-            "x": 545,
+            "x": 450,
             "presentation": "front",
             "gap": 12,
             "itemIds": [
-              "book-6"
+              "book-paper-moon"
             ]
           },
           {
-            "id": "group-front-a",
-            "kind": "group",
-            "x": 370,
-            "presentation": "front",
-            "gap": 12,
-            "itemIds": [
-              "book-5"
-            ]
+            "id": "decor-c3950f56-edc",
+            "kind": "decoration",
+            "x": 270,
+            "assetId": "decor-snowglobe-simple-c",
+            "scale": 1,
+            "verticalOffset": 10,
+            "description": ""
           }
         ]
       },
@@ -2092,41 +2382,36 @@
         "clearance": 200,
         "objects": [
           {
-            "id": "candle-1",
-            "kind": "decoration",
-            "x": 925,
-            "presetId": "candle",
-            "scale": 0.6,
-            "description": ""
-          },
-          {
-            "id": "cactus-1",
-            "kind": "decoration",
-            "x": 845,
-            "presetId": "cactus",
-            "scale": 0.8,
-            "description": ""
-          },
-          {
-            "id": "cat-1",
-            "kind": "decoration",
-            "x": 75,
-            "presetId": "cat",
-            "scale": 0.85,
-            "description": ""
-          },
-          {
             "id": "group-19b560c6-854",
             "kind": "group",
-            "x": 210,
+            "x": 145,
             "presentation": "front",
-            "gap": 17,
+            "gap": 10,
             "itemIds": [
-              "game-2",
               "game-swan-song",
               "game-black-sheep-town",
-              "game-hira-hira-hihiru"
+              "game-hira-hira-hihiru",
+              "game-little-busters",
+              "game-shigatsu-youka"
             ]
+          },
+          {
+            "id": "sunday-plush-a",
+            "kind": "decoration",
+            "x": 0,
+            "assetId": "decor-sunday-simple-a",
+            "scale": 1.25,
+            "verticalOffset": 6,
+            "description": "星期日毛绒玩偶 · 简约 A 款"
+          },
+          {
+            "id": "decor-3c343356-b1b",
+            "kind": "decoration",
+            "x": 805,
+            "assetId": "decor-panda-simple-c",
+            "scale": 0.7,
+            "verticalOffset": 9,
+            "description": ""
           }
         ]
       },
@@ -2148,9 +2433,18 @@
             ]
           },
           {
+            "id": "decor-98748b13-6e5",
+            "kind": "decoration",
+            "x": 790,
+            "assetId": "decor-christmas-tree-simple-a",
+            "scale": 1.1,
+            "verticalOffset": 3,
+            "description": ""
+          },
+          {
             "id": "group-spines-b",
             "kind": "group",
-            "x": 300,
+            "x": 485,
             "presentation": "spine",
             "gap": 7,
             "itemIds": [
@@ -2160,11 +2454,12 @@
             ]
           },
           {
-            "id": "plant-2",
+            "id": "decor-10fd69dd-a6e",
             "kind": "decoration",
-            "x": 810,
-            "presetId": "plant",
+            "x": 250,
+            "assetId": "decor-koala-simple-c",
             "scale": 1,
+            "verticalOffset": 4,
             "description": ""
           }
         ]
