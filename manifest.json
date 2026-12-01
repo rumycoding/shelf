@@ -194,6 +194,34 @@
       "height": 872,
       "alt": "奶油三角琴 · 正面开盖",
       "source": "AI-generated bookshelf ornament; approved front open-lid artwork; locally composited lid with the closed-view shared body on matching 957x872 canvases; alternate form for decor-piano-simple-a; lossless display"
+    },
+    "cover-rewrite-douban": {
+      "path": "assets/cover-rewrite-douban-5881e3e43bd1fdb4.webp",
+      "width": 300,
+      "height": 444,
+      "alt": "Rewrite 游戏原版封面（豆瓣）",
+      "source": "豆瓣《改写 Rewrite》https://www.douban.com/game/10770257/；封面 https://img9.doubanio.com/lpic/s28944655.jpg；原作 Key，非 AI 生成"
+    },
+    "decor-rewrite-kotori-a": {
+      "path": "assets/decor-rewrite-kotori-a-c0545a4b41b37cd6.webp",
+      "width": 914,
+      "height": 943,
+      "alt": "神户小鸟 · Rewrite 坐姿玩偶",
+      "source": "AI-generated bookshelf ornament; Rewrite Kanbe Kotori; selected option A; generated with gpt_image_2_reference.py, medium quality"
+    },
+    "image-35428131-3cb": {
+      "path": "assets/image-35428131-3cb-0f2f93c1f60877d9.webp",
+      "width": 1360,
+      "height": 768,
+      "alt": "ca56fa21eeaffb1e12067af9d9516418.jpg",
+      "source": ""
+    },
+    "image-c8f235ee-481": {
+      "path": "assets/image-c8f235ee-481-0c4f4d67c992a756.webp",
+      "width": 1360,
+      "height": 768,
+      "alt": "17de0de22c376653e6211ce665a49ea2.jpg",
+      "source": ""
     }
   },
   "items": [
@@ -2315,6 +2343,81 @@
         }
       ],
       "originalImageLayout": "equal"
+    },
+    {
+      "id": "game-rewrite",
+      "title": "Rewrite",
+      "creators": [
+        "Key",
+        "田中ロミオ"
+      ],
+      "tags": [
+        "AVG",
+        "环保",
+        "校园",
+        "超能力"
+      ],
+      "rating": 5,
+      "recordedAt": "2026-12-01",
+      "completedAt": "2022-08-02",
+      "summary": "写给我自己的文字",
+      "review": [
+        {
+          "id": "review-rewrite-intro",
+          "type": "paragraph",
+          "spoiler": false,
+          "content": [
+            {
+              "type": "text",
+              "text": "在我的游戏史上，很少有一部作品这样触动我。所以即使是四年以后回去看这部作品，我还是会回想起当时的感受，也能发现这部作品给现在的我带来的变化。",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "review-rewrite-spoilers",
+          "type": "paragraph",
+          "spoiler": true,
+          "content": [
+            {
+              "type": "text",
+              "text": "我会这么喜欢小鸟线，或许是因为她有着很多和我相似的地方。小鸟身上总是隐藏着一种神秘感，当别人想要接近她时，她就会远离，因为她害怕别人发现自己背负的秘密。在她身上，我看到了一些过去的自己的影子。可能因为成长环境的关系，当时家里花了很多钱让我读了一所很好的初中，我周围的朋友家庭条件都很好，而我们家几乎没什么钱。所以入学以后，一种自卑感几乎笼罩了我的中学时代。我总是下意识地和人保持着距离，没什么深交的朋友————或者说，我害怕与人深交。因为我太想表现得和别人一样了，我很害怕，当她们了解我以后，就会发现我和她们不一样，我很害怕这种表面上的友谊也无法维持。\n\n当然，小鸟的秘密比我的秘密沉重得多。我还记得ロミオ在描写那场引发事件的车祸时候用的语言。她说，当她看到父母和自己从车窗玻璃飞到空中的时候，她笑了，甚至觉得那是童话故事般的场景。我就想，啊，原来有人是这样写作的，原来人在遇到这样的意外时，除了恐惧还会觉得有趣，作者用一句话就描述了人感受的细腻和丰富，而这有些奇妙的画面深深地击中了我。\n\n故事里的小鸟总是表现得又悲伤又绝望，以至于我们忽略了她的另一面。我觉得她是勇敢的，在面对那样的变故，她独自承担了一切，独自把自己养大，还坚强地活了下去。而她选择独自回到森林，也是为了履行自己的使命，而不是逃走。这何尝不是一种勇敢？她好不容易才守护住一些东西，开辟出自己的一片小小天地，但命运并不会对勇敢的人网开一面，它只准备了更多的痛苦来将人击垮。当拥有的一切再次被摧毁，我们真正看到了小鸟的绝望。\n\n很少有作品这样诚实地描写人的脆弱，更多作品都喜欢歌颂人的勇敢，好像只要勇敢了，一切都能迎刃而解。但是那些勇敢尝试了，但是因为各种各样的原因失败的人呢？我们应该如何看待？胜利者会给这种人打上懦弱的标签，好像没有赢就没有尝试过。但作者不同，他写了这样一个故事，然后试图告诉我如何去面对生命的灰暗时刻。那并不是一个复杂的道理，只是要放下一些执着的东西。小鸟放弃了使命和超能力，背着男主一步一步往前走。她不再依靠曾经紧紧抓住的东西，而是凭借自己的力量，一步一步拉着男主去了医院。\n\n我很难形容阅读这一段的感受。我一直在哭，但心里却觉得很轻松。看着小鸟一步一步往前走，哪怕没有超能力，还是凭着气势对抗挡路的魔物，我忽然觉得，自己对很多事释怀了。好像曾经很在意的东西都不再重要了：那些面子，那些伪装，那些害怕和别人不一样、担心别人怎么看的念头。这些我曾经觉得无比重要、紧紧包裹住我的东西，都不重要了。而那些为它们难过的时刻，也过去了。我终于看到了那层伪装下的自己，我不像伪装的那么好，但也没有那么差，我觉得自己充满了力量。因为我知道，放下这些东西之后，剩下的路，我也可以靠自己的力气走下去。\n\n我想，这就是写给我的作品。",
+              "marks": []
+            }
+          ]
+        }
+      ],
+      "notes": [],
+      "visibility": "public",
+      "coverFocusX": 47,
+      "coverFocusY": 7,
+      "kind": "game",
+      "status": "completed",
+      "platforms": [
+        "PC"
+      ],
+      "releasedAt": "2011-06-24",
+      "caseColor": "#cef0c1",
+      "discColor": "#b7c8aa",
+      "stylizedCoverAssetId": "cover-rewrite-douban",
+      "originalImageAssetId": "image-35428131-3cb",
+      "originalImageSpoiler": false,
+      "originalImages": [
+        {
+          "assetId": "image-35428131-3cb",
+          "spoiler": false,
+          "fit": "cover",
+          "focusX": 14,
+          "focusY": 50
+        },
+        {
+          "assetId": "image-c8f235ee-481",
+          "spoiler": false,
+          "fit": "cover",
+          "focusX": 50,
+          "focusY": 58
+        }
+      ]
     }
   ],
   "shelf": {
@@ -2324,19 +2427,6 @@
         "width": 1000,
         "clearance": 200,
         "objects": [
-          {
-            "id": "group-spines",
-            "kind": "group",
-            "x": 40,
-            "presentation": "spine",
-            "gap": 7,
-            "itemIds": [
-              "book-1",
-              "book-2",
-              "book-3",
-              "book-4"
-            ]
-          },
           {
             "id": "decor-353f4b8a-d6c",
             "kind": "decoration",
@@ -2356,23 +2446,32 @@
             "description": ""
           },
           {
-            "id": "group-paper-moon",
-            "kind": "group",
-            "x": 450,
-            "presentation": "front",
-            "gap": 12,
-            "itemIds": [
-              "book-paper-moon"
-            ]
-          },
-          {
             "id": "decor-c3950f56-edc",
             "kind": "decoration",
-            "x": 270,
+            "x": 100,
             "assetId": "decor-snowglobe-simple-c",
             "scale": 1,
             "verticalOffset": 10,
             "description": ""
+          },
+          {
+            "id": "decor-35069d40-95e",
+            "kind": "decoration",
+            "x": 310,
+            "assetId": "decor-rewrite-kotori-a",
+            "scale": 1,
+            "verticalOffset": 8,
+            "description": ""
+          },
+          {
+            "id": "group-rewrite",
+            "kind": "group",
+            "x": 445,
+            "presentation": "front",
+            "gap": 10,
+            "itemIds": [
+              "game-rewrite"
+            ]
           }
         ]
       },
@@ -2433,15 +2532,6 @@
             ]
           },
           {
-            "id": "decor-98748b13-6e5",
-            "kind": "decoration",
-            "x": 790,
-            "assetId": "decor-christmas-tree-simple-a",
-            "scale": 1.1,
-            "verticalOffset": 3,
-            "description": ""
-          },
-          {
             "id": "group-spines-b",
             "kind": "group",
             "x": 485,
@@ -2461,6 +2551,25 @@
             "scale": 1,
             "verticalOffset": 4,
             "description": ""
+          },
+          {
+            "id": "decor-98748b13-6e5",
+            "kind": "decoration",
+            "x": 690,
+            "assetId": "decor-christmas-tree-simple-a",
+            "scale": 1.1,
+            "verticalOffset": 3,
+            "description": ""
+          },
+          {
+            "id": "group-paper-moon",
+            "kind": "group",
+            "x": 815,
+            "presentation": "front",
+            "gap": 12,
+            "itemIds": [
+              "book-paper-moon"
+            ]
           }
         ]
       }
