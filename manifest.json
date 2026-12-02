@@ -7,23 +7,9 @@
   },
   "settings": {
     "wideBookMinPages": 320,
-    "defaultSort": "recordedAt"
+    "defaultSort": "rating"
   },
   "assets": {
-    "cover-book": {
-      "path": "assets/cover-book.png",
-      "width": 1024,
-      "height": 1536,
-      "alt": "原创示例插画",
-      "source": "本站原创生成示例，不是实际作品封面"
-    },
-    "cover-game": {
-      "path": "assets/cover-game.png",
-      "width": 1024,
-      "height": 1024,
-      "alt": "原创示例插画",
-      "source": "本站原创生成示例，不是实际作品封面"
-    },
     "image-ba4e447f-562": {
       "path": "assets/image-ba4e447f-562-13fb704dbab92cf1.webp",
       "width": 640,
@@ -222,1583 +208,37 @@
       "height": 768,
       "alt": "17de0de22c376653e6211ce665a49ea2.jpg",
       "source": ""
+    },
+    "cover-stella-douban": {
+      "path": "assets/cover-stella-douban-dc15881ec74f0f89.webp",
+      "width": 303,
+      "height": 438,
+      "alt": "星之终途 終のステラ 游戏封面",
+      "source": "Key 游戏原版封面，非 AI 生成；https://www.douban.com/game/35900584/；https://img3.doubanio.com/lpic/s34220238.jpg"
+    },
+    "image-5afc9e74-88b": {
+      "path": "assets/image-5afc9e74-88b-27effd5326bbde82.webp",
+      "width": 1600,
+      "height": 900,
+      "alt": "p10073586.webp",
+      "source": ""
+    },
+    "image-b8670747-78b": {
+      "path": "assets/image-b8670747-78b-b6979eed56dfa3b6.webp",
+      "width": 474,
+      "height": 266,
+      "alt": "OIP (3).webp",
+      "source": ""
+    },
+    "cover-shiro-douban": {
+      "path": "assets/cover-shiro-douban-a03efdcb1baf6636.webp",
+      "width": 297,
+      "height": 447,
+      "alt": "星空列车与白的旅行：豆瓣条目封面",
+      "source": "游戏原封面，来源：豆瓣 https://www.douban.com/game/35466434/ ；图片 https://img3.doubanio.com/lpic/s34713242.jpg ，非 AI 生成"
     }
   },
   "items": [
-    {
-      "id": "book-1",
-      "title": "人间的片刻",
-      "creators": [
-        "示例作者"
-      ],
-      "tags": [
-        "文学",
-        "自然"
-      ],
-      "rating": 4.64,
-      "recordedAt": "2026-10-01",
-      "completedAt": null,
-      "summary": "在平凡的日子里，留下一点值得记住的光。",
-      "review": [
-        {
-          "id": "review-0-1",
-          "type": "paragraph",
-          "spoiler": false,
-          "content": [
-            {
-              "type": "text",
-              "text": "这是一条原创演示记录，不代表对任何真实作品的评价。日常的片刻被轻轻拾起，像是夹在书页里的一片叶子。读到这里时，我想起了一个安静的午后。",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "review-0-2",
-          "type": "paragraph",
-          "spoiler": false,
-          "content": [
-            {
-              "type": "text",
-              "text": "我喜欢那些不急于给出答案的段落。它们留出空白，让人把自己的经历放进去。合上书以后，故事的节奏仍然在心里慢慢继续。\n\n我喜欢那些不急于给出答案的段落。它们留出空白，让人把自己的经历放进去。合上书以后，故事的节奏仍然在心里慢慢继续。\n\n我喜欢那些不急于给出答案的段落。它们留出空白，让人把自己的经历放进去。合上书以后，故事的节奏仍然在心里慢慢继续。",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "review-0-3",
-          "type": "paragraph",
-          "spoiler": true,
-          "content": [
-            {
-              "type": "text",
-              "text": "这一段用来演示剧透保护。实际使用时，可以逐段标记；默认阅读和图片分享都不会自动展开它。\n哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈",
-              "marks": []
-            }
-          ]
-        }
-      ],
-      "notes": [
-        {
-          "id": "note-0",
-          "kind": "reflection",
-          "title": "关于慢下来",
-          "spoiler": false,
-          "body": [
-            {
-              "id": "note-body-0",
-              "type": "paragraph",
-              "spoiler": false,
-              "content": [
-                {
-                  "type": "text",
-                  "text": "不必把每一天都填满。留一点空间给散步、发呆，以及没有目的的阅读。",
-                  "marks": []
-                }
-              ]
-            }
-          ],
-          "source": null,
-          "commentary": [
-            {
-              "id": "note-comment-0",
-              "type": "paragraph",
-              "spoiler": false,
-              "content": [
-                {
-                  "type": "text",
-                  "text": "这是一条个人随想，不是作品摘录。",
-                  "marks": []
-                }
-              ]
-            }
-          ]
-        }
-      ],
-      "visibility": "public",
-      "kind": "book",
-      "status": "active",
-      "pageCount": 180,
-      "thicknessMode": "auto",
-      "manualThickness": "regular",
-      "height": "regular",
-      "bodyColor": "#6d42ae",
-      "coverAssetId": "cover-book"
-    },
-    {
-      "id": "book-2",
-      "title": "山间来信",
-      "creators": [
-        "示例作者"
-      ],
-      "tags": [
-        "生活",
-        "随想"
-      ],
-      "rating": 4.3,
-      "recordedAt": "2026-10-02",
-      "completedAt": "2026-10-18",
-      "summary": "在平凡的日子里，留下一点值得记住的光。",
-      "review": [
-        {
-          "id": "review-1-1",
-          "type": "paragraph",
-          "spoiler": false,
-          "content": [
-            {
-              "type": "text",
-              "text": "这是一条原创演示记录，不代表对任何真实作品的评价。日常的片刻被轻轻拾起，像是夹在书页里的一片叶子。读到这里时，我想起了一个安静的午后。",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "review-1-2",
-          "type": "paragraph",
-          "spoiler": false,
-          "content": [
-            {
-              "type": "text",
-              "text": "我喜欢那些不急于给出答案的段落。它们留出空白，让人把自己的经历放进去。合上书以后，故事的节奏仍然在心里慢慢继续。",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "review-1-3",
-          "type": "paragraph",
-          "spoiler": true,
-          "content": [
-            {
-              "type": "text",
-              "text": "这一段用来演示剧透保护。实际使用时，可以逐段标记；默认阅读和图片分享都不会自动展开它。",
-              "marks": []
-            }
-          ]
-        }
-      ],
-      "notes": [
-        {
-          "id": "note-1",
-          "kind": "reflection",
-          "title": "关于慢下来",
-          "spoiler": false,
-          "body": [
-            {
-              "id": "note-body-1",
-              "type": "paragraph",
-              "spoiler": false,
-              "content": [
-                {
-                  "type": "text",
-                  "text": "不必把每一天都填满。留一点空间给散步、发呆，以及没有目的的阅读。",
-                  "marks": []
-                }
-              ]
-            }
-          ],
-          "source": null,
-          "commentary": [
-            {
-              "id": "note-comment-1",
-              "type": "paragraph",
-              "spoiler": false,
-              "content": [
-                {
-                  "type": "text",
-                  "text": "这是一条个人随想，不是作品摘录。",
-                  "marks": []
-                }
-              ]
-            }
-          ]
-        }
-      ],
-      "visibility": "public",
-      "kind": "book",
-      "status": "completed",
-      "pageCount": 215,
-      "thicknessMode": "auto",
-      "manualThickness": "regular",
-      "height": "short",
-      "bodyColor": "#7798b6",
-      "coverAssetId": null
-    },
-    {
-      "id": "book-3",
-      "title": "夜航手记",
-      "creators": [
-        "示例作者"
-      ],
-      "tags": [
-        "文学",
-        "自然"
-      ],
-      "rating": 3.87,
-      "recordedAt": "2026-10-03",
-      "completedAt": "2026-10-18",
-      "summary": "在平凡的日子里，留下一点值得记住的光。",
-      "review": [
-        {
-          "id": "review-2-1",
-          "type": "paragraph",
-          "spoiler": false,
-          "content": [
-            {
-              "type": "text",
-              "text": "这是一条原创演示记录，不代表对任何真实作品的评价。日常的片刻被轻轻拾起，像是夹在书页里的一片叶子。读到这里时，我想起了一个安静的午后。",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "review-2-2",
-          "type": "paragraph",
-          "spoiler": false,
-          "content": [
-            {
-              "type": "text",
-              "text": "我喜欢那些不急于给出答案的段落。它们留出空白，让人把自己的经历放进去。合上书以后，故事的节奏仍然在心里慢慢继续。",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "review-2-3",
-          "type": "paragraph",
-          "spoiler": true,
-          "content": [
-            {
-              "type": "text",
-              "text": "这一段用来演示剧透保护。实际使用时，可以逐段标记；默认阅读和图片分享都不会自动展开它。",
-              "marks": []
-            }
-          ]
-        }
-      ],
-      "notes": [
-        {
-          "id": "note-2",
-          "kind": "reflection",
-          "title": "关于慢下来",
-          "spoiler": false,
-          "body": [
-            {
-              "id": "note-body-2",
-              "type": "paragraph",
-              "spoiler": false,
-              "content": [
-                {
-                  "type": "text",
-                  "text": "不必把每一天都填满。留一点空间给散步、发呆，以及没有目的的阅读。",
-                  "marks": []
-                }
-              ]
-            }
-          ],
-          "source": null,
-          "commentary": [
-            {
-              "id": "note-comment-2",
-              "type": "paragraph",
-              "spoiler": false,
-              "content": [
-                {
-                  "type": "text",
-                  "text": "这是一条个人随想，不是作品摘录。",
-                  "marks": []
-                }
-              ]
-            }
-          ]
-        }
-      ],
-      "visibility": "public",
-      "kind": "book",
-      "status": "completed",
-      "pageCount": 250,
-      "thicknessMode": "auto",
-      "manualThickness": "regular",
-      "height": "regular",
-      "bodyColor": "#dcad58",
-      "coverAssetId": null
-    },
-    {
-      "id": "book-4",
-      "title": "橘色的风",
-      "creators": [
-        "示例作者"
-      ],
-      "tags": [
-        "生活",
-        "随想"
-      ],
-      "rating": 4.9,
-      "recordedAt": "2026-10-04",
-      "completedAt": null,
-      "summary": "在平凡的日子里，留下一点值得记住的光。",
-      "review": [
-        {
-          "id": "review-3-1",
-          "type": "paragraph",
-          "spoiler": false,
-          "content": [
-            {
-              "type": "text",
-              "text": "这是一条原创演示记录，不代表对任何真实作品的评价。日常的片刻被轻轻拾起，像是夹在书页里的一片叶子。读到这里时，我想起了一个安静的午后。",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "review-3-2",
-          "type": "paragraph",
-          "spoiler": false,
-          "content": [
-            {
-              "type": "text",
-              "text": "我喜欢那些不急于给出答案的段落。它们留出空白，让人把自己的经历放进去。合上书以后，故事的节奏仍然在心里慢慢继续。",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "review-3-3",
-          "type": "paragraph",
-          "spoiler": true,
-          "content": [
-            {
-              "type": "text",
-              "text": "这一段用来演示剧透保护。实际使用时，可以逐段标记；默认阅读和图片分享都不会自动展开它。",
-              "marks": []
-            }
-          ]
-        }
-      ],
-      "notes": [
-        {
-          "id": "note-3",
-          "kind": "reflection",
-          "title": "关于慢下来",
-          "spoiler": false,
-          "body": [
-            {
-              "id": "note-body-3",
-              "type": "paragraph",
-              "spoiler": false,
-              "content": [
-                {
-                  "type": "text",
-                  "text": "不必把每一天都填满。留一点空间给散步、发呆，以及没有目的的阅读。",
-                  "marks": []
-                }
-              ]
-            }
-          ],
-          "source": null,
-          "commentary": [
-            {
-              "id": "note-comment-3",
-              "type": "paragraph",
-              "spoiler": false,
-              "content": [
-                {
-                  "type": "text",
-                  "text": "这是一条个人随想，不是作品摘录。",
-                  "marks": []
-                }
-              ]
-            }
-          ]
-        }
-      ],
-      "visibility": "public",
-      "kind": "book",
-      "status": "active",
-      "pageCount": 285,
-      "thicknessMode": "auto",
-      "manualThickness": "regular",
-      "height": "regular",
-      "bodyColor": "#ce8162",
-      "coverAssetId": "cover-book"
-    },
-    {
-      "id": "book-5",
-      "title": "漫长的午后",
-      "creators": [
-        "示例作者"
-      ],
-      "tags": [
-        "文学",
-        "自然"
-      ],
-      "rating": 4.64,
-      "recordedAt": "2026-10-05",
-      "completedAt": "2026-10-18",
-      "summary": "在平凡的日子里，留下一点值得记住的光。",
-      "review": [
-        {
-          "id": "review-4-1",
-          "type": "paragraph",
-          "spoiler": false,
-          "content": [
-            {
-              "type": "text",
-              "text": "这是一条原创演示记录，不代表对任何真实作品的评价。日常的片刻被轻轻拾起，像是夹在书页里的一片叶子。读到这里时，我想起了一个安静的午后。",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "review-4-2",
-          "type": "paragraph",
-          "spoiler": false,
-          "content": [
-            {
-              "type": "text",
-              "text": "我喜欢那些不急于给出答案的段落。它们留出空白，让人把自己的经历放进去。合上书以后，故事的节奏仍然在心里慢慢继续。",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "review-4-3",
-          "type": "paragraph",
-          "spoiler": true,
-          "content": [
-            {
-              "type": "text",
-              "text": "这一段用来演示剧透保护。实际使用时，可以逐段标记；默认阅读和图片分享都不会自动展开它。",
-              "marks": []
-            }
-          ]
-        }
-      ],
-      "notes": [
-        {
-          "id": "note-4",
-          "kind": "reflection",
-          "title": "关于慢下来",
-          "spoiler": false,
-          "body": [
-            {
-              "id": "note-body-4",
-              "type": "paragraph",
-              "spoiler": false,
-              "content": [
-                {
-                  "type": "text",
-                  "text": "不必把每一天都填满。留一点空间给散步、发呆，以及没有目的的阅读。",
-                  "marks": []
-                }
-              ]
-            }
-          ],
-          "source": null,
-          "commentary": [
-            {
-              "id": "note-comment-4",
-              "type": "paragraph",
-              "spoiler": false,
-              "content": [
-                {
-                  "type": "text",
-                  "text": "这是一条个人随想，不是作品摘录。",
-                  "marks": []
-                }
-              ]
-            }
-          ]
-        }
-      ],
-      "visibility": "public",
-      "kind": "book",
-      "status": "completed",
-      "pageCount": 320,
-      "thicknessMode": "auto",
-      "manualThickness": "regular",
-      "height": "regular",
-      "bodyColor": "#a497b7",
-      "coverAssetId": null
-    },
-    {
-      "id": "book-6",
-      "title": "森林之外",
-      "creators": [
-        "示例作者"
-      ],
-      "tags": [
-        "生活",
-        "随想"
-      ],
-      "rating": 4.3,
-      "recordedAt": "2026-10-06",
-      "completedAt": "2026-10-18",
-      "summary": "在平凡的日子里，留下一点值得记住的光。",
-      "review": [
-        {
-          "id": "review-5-1",
-          "type": "paragraph",
-          "spoiler": false,
-          "content": [
-            {
-              "type": "text",
-              "text": "这是一条原创演示记录，不代表对任何真实作品的评价。日常的片刻被轻轻拾起，像是夹在书页里的一片叶子。读到这里时，我想起了一个安静的午后。",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "review-5-2",
-          "type": "paragraph",
-          "spoiler": false,
-          "content": [
-            {
-              "type": "text",
-              "text": "我喜欢那些不急于给出答案的段落。它们留出空白，让人把自己的经历放进去。合上书以后，故事的节奏仍然在心里慢慢继续。",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "review-5-3",
-          "type": "paragraph",
-          "spoiler": true,
-          "content": [
-            {
-              "type": "text",
-              "text": "这一段用来演示剧透保护。实际使用时，可以逐段标记；默认阅读和图片分享都不会自动展开它。",
-              "marks": []
-            }
-          ]
-        }
-      ],
-      "notes": [
-        {
-          "id": "note-5",
-          "kind": "reflection",
-          "title": "关于慢下来",
-          "spoiler": false,
-          "body": [
-            {
-              "id": "note-body-5",
-              "type": "paragraph",
-              "spoiler": false,
-              "content": [
-                {
-                  "type": "text",
-                  "text": "不必把每一天都填满。留一点空间给散步、发呆，以及没有目的的阅读。",
-                  "marks": []
-                }
-              ]
-            }
-          ],
-          "source": null,
-          "commentary": [
-            {
-              "id": "note-comment-5",
-              "type": "paragraph",
-              "spoiler": false,
-              "content": [
-                {
-                  "type": "text",
-                  "text": "这是一条个人随想，不是作品摘录。",
-                  "marks": []
-                }
-              ]
-            }
-          ]
-        }
-      ],
-      "visibility": "public",
-      "kind": "book",
-      "status": "completed",
-      "pageCount": 355,
-      "thicknessMode": "auto",
-      "manualThickness": "regular",
-      "height": "short",
-      "bodyColor": "#8b9e77",
-      "coverAssetId": null
-    },
-    {
-      "id": "book-7",
-      "title": "雨天的散步",
-      "creators": [
-        "示例作者"
-      ],
-      "tags": [
-        "文学",
-        "自然"
-      ],
-      "rating": 3.87,
-      "recordedAt": "2026-10-07",
-      "completedAt": null,
-      "summary": "在平凡的日子里，留下一点值得记住的光。",
-      "review": [
-        {
-          "id": "review-6-1",
-          "type": "paragraph",
-          "spoiler": false,
-          "content": [
-            {
-              "type": "text",
-              "text": "这是一条原创演示记录，不代表对任何真实作品的评价。日常的片刻被轻轻拾起，像是夹在书页里的一片叶子。读到这里时，我想起了一个安静的午后。",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "review-6-2",
-          "type": "paragraph",
-          "spoiler": false,
-          "content": [
-            {
-              "type": "text",
-              "text": "我喜欢那些不急于给出答案的段落。它们留出空白，让人把自己的经历放进去。合上书以后，故事的节奏仍然在心里慢慢继续。",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "review-6-3",
-          "type": "paragraph",
-          "spoiler": true,
-          "content": [
-            {
-              "type": "text",
-              "text": "这一段用来演示剧透保护。实际使用时，可以逐段标记；默认阅读和图片分享都不会自动展开它。",
-              "marks": []
-            }
-          ]
-        }
-      ],
-      "notes": [
-        {
-          "id": "note-6",
-          "kind": "reflection",
-          "title": "关于慢下来",
-          "spoiler": false,
-          "body": [
-            {
-              "id": "note-body-6",
-              "type": "paragraph",
-              "spoiler": false,
-              "content": [
-                {
-                  "type": "text",
-                  "text": "不必把每一天都填满。留一点空间给散步、发呆，以及没有目的的阅读。",
-                  "marks": []
-                }
-              ]
-            }
-          ],
-          "source": null,
-          "commentary": [
-            {
-              "id": "note-comment-6",
-              "type": "paragraph",
-              "spoiler": false,
-              "content": [
-                {
-                  "type": "text",
-                  "text": "这是一条个人随想，不是作品摘录。",
-                  "marks": []
-                }
-              ]
-            }
-          ]
-        }
-      ],
-      "visibility": "public",
-      "kind": "book",
-      "status": "active",
-      "pageCount": 390,
-      "thicknessMode": "auto",
-      "manualThickness": "regular",
-      "height": "regular",
-      "bodyColor": "#7798b6",
-      "coverAssetId": "cover-book"
-    },
-    {
-      "id": "book-8",
-      "title": "小岛日记",
-      "creators": [
-        "示例作者"
-      ],
-      "tags": [
-        "生活",
-        "随想"
-      ],
-      "rating": 4.9,
-      "recordedAt": "2026-10-08",
-      "completedAt": "2026-10-18",
-      "summary": "在平凡的日子里，留下一点值得记住的光。",
-      "review": [
-        {
-          "id": "review-7-1",
-          "type": "paragraph",
-          "spoiler": false,
-          "content": [
-            {
-              "type": "text",
-              "text": "这是一条原创演示记录，不代表对任何真实作品的评价。日常的片刻被轻轻拾起，像是夹在书页里的一片叶子。读到这里时，我想起了一个安静的午后。",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "review-7-2",
-          "type": "paragraph",
-          "spoiler": false,
-          "content": [
-            {
-              "type": "text",
-              "text": "我喜欢那些不急于给出答案的段落。它们留出空白，让人把自己的经历放进去。合上书以后，故事的节奏仍然在心里慢慢继续。",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "review-7-3",
-          "type": "paragraph",
-          "spoiler": true,
-          "content": [
-            {
-              "type": "text",
-              "text": "这一段用来演示剧透保护。实际使用时，可以逐段标记；默认阅读和图片分享都不会自动展开它。",
-              "marks": []
-            }
-          ]
-        }
-      ],
-      "notes": [
-        {
-          "id": "note-7",
-          "kind": "reflection",
-          "title": "关于慢下来",
-          "spoiler": false,
-          "body": [
-            {
-              "id": "note-body-7",
-              "type": "paragraph",
-              "spoiler": false,
-              "content": [
-                {
-                  "type": "text",
-                  "text": "不必把每一天都填满。留一点空间给散步、发呆，以及没有目的的阅读。",
-                  "marks": []
-                }
-              ]
-            }
-          ],
-          "source": null,
-          "commentary": [
-            {
-              "id": "note-comment-7",
-              "type": "paragraph",
-              "spoiler": false,
-              "content": [
-                {
-                  "type": "text",
-                  "text": "这是一条个人随想，不是作品摘录。",
-                  "marks": []
-                }
-              ]
-            }
-          ]
-        }
-      ],
-      "visibility": "public",
-      "kind": "book",
-      "status": "completed",
-      "pageCount": 425,
-      "thicknessMode": "auto",
-      "manualThickness": "regular",
-      "height": "regular",
-      "bodyColor": "#dcad58",
-      "coverAssetId": null
-    },
-    {
-      "id": "book-9",
-      "title": "走过四季",
-      "creators": [
-        "示例作者"
-      ],
-      "tags": [
-        "文学",
-        "自然"
-      ],
-      "rating": 4.64,
-      "recordedAt": "2026-10-09",
-      "completedAt": "2026-10-18",
-      "summary": "在平凡的日子里，留下一点值得记住的光。",
-      "review": [
-        {
-          "id": "review-8-1",
-          "type": "paragraph",
-          "spoiler": false,
-          "content": [
-            {
-              "type": "text",
-              "text": "这是一条原创演示记录，不代表对任何真实作品的评价。日常的片刻被轻轻拾起，像是夹在书页里的一片叶子。读到这里时，我想起了一个安静的午后。",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "review-8-2",
-          "type": "paragraph",
-          "spoiler": false,
-          "content": [
-            {
-              "type": "text",
-              "text": "我喜欢那些不急于给出答案的段落。它们留出空白，让人把自己的经历放进去。合上书以后，故事的节奏仍然在心里慢慢继续。",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "review-8-3",
-          "type": "paragraph",
-          "spoiler": true,
-          "content": [
-            {
-              "type": "text",
-              "text": "这一段用来演示剧透保护。实际使用时，可以逐段标记；默认阅读和图片分享都不会自动展开它。",
-              "marks": []
-            }
-          ]
-        }
-      ],
-      "notes": [
-        {
-          "id": "note-8",
-          "kind": "reflection",
-          "title": "关于慢下来",
-          "spoiler": false,
-          "body": [
-            {
-              "id": "note-body-8",
-              "type": "paragraph",
-              "spoiler": false,
-              "content": [
-                {
-                  "type": "text",
-                  "text": "不必把每一天都填满。留一点空间给散步、发呆，以及没有目的的阅读。",
-                  "marks": []
-                }
-              ]
-            }
-          ],
-          "source": null,
-          "commentary": [
-            {
-              "id": "note-comment-8",
-              "type": "paragraph",
-              "spoiler": false,
-              "content": [
-                {
-                  "type": "text",
-                  "text": "这是一条个人随想，不是作品摘录。",
-                  "marks": []
-                }
-              ]
-            }
-          ]
-        }
-      ],
-      "visibility": "public",
-      "kind": "book",
-      "status": "completed",
-      "pageCount": 460,
-      "thicknessMode": "auto",
-      "manualThickness": "regular",
-      "height": "regular",
-      "bodyColor": "#ce8162",
-      "coverAssetId": null
-    },
-    {
-      "id": "book-10",
-      "title": "一间自己的房间",
-      "creators": [
-        "示例作者"
-      ],
-      "tags": [
-        "生活",
-        "随想"
-      ],
-      "rating": 4.3,
-      "recordedAt": "2026-10-10",
-      "completedAt": null,
-      "summary": "在平凡的日子里，留下一点值得记住的光。",
-      "review": [
-        {
-          "id": "review-9-1",
-          "type": "paragraph",
-          "spoiler": false,
-          "content": [
-            {
-              "type": "text",
-              "text": "这是一条原创演示记录，不代表对任何真实作品的评价。日常的片刻被轻轻拾起，像是夹在书页里的一片叶子。读到这里时，我想起了一个安静的午后。",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "review-9-2",
-          "type": "paragraph",
-          "spoiler": false,
-          "content": [
-            {
-              "type": "text",
-              "text": "我喜欢那些不急于给出答案的段落。它们留出空白，让人把自己的经历放进去。合上书以后，故事的节奏仍然在心里慢慢继续。",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "review-9-3",
-          "type": "paragraph",
-          "spoiler": true,
-          "content": [
-            {
-              "type": "text",
-              "text": "这一段用来演示剧透保护。实际使用时，可以逐段标记；默认阅读和图片分享都不会自动展开它。",
-              "marks": []
-            }
-          ]
-        }
-      ],
-      "notes": [
-        {
-          "id": "note-9",
-          "kind": "reflection",
-          "title": "关于慢下来",
-          "spoiler": false,
-          "body": [
-            {
-              "id": "note-body-9",
-              "type": "paragraph",
-              "spoiler": false,
-              "content": [
-                {
-                  "type": "text",
-                  "text": "不必把每一天都填满。留一点空间给散步、发呆，以及没有目的的阅读。",
-                  "marks": []
-                }
-              ]
-            }
-          ],
-          "source": null,
-          "commentary": [
-            {
-              "id": "note-comment-9",
-              "type": "paragraph",
-              "spoiler": false,
-              "content": [
-                {
-                  "type": "text",
-                  "text": "这是一条个人随想，不是作品摘录。",
-                  "marks": []
-                }
-              ]
-            }
-          ]
-        }
-      ],
-      "visibility": "public",
-      "kind": "book",
-      "status": "active",
-      "pageCount": 495,
-      "thicknessMode": "auto",
-      "manualThickness": "regular",
-      "height": "short",
-      "bodyColor": "#a497b7",
-      "coverAssetId": "cover-book"
-    },
-    {
-      "id": "book-11",
-      "title": "远方的灯",
-      "creators": [
-        "示例作者"
-      ],
-      "tags": [
-        "文学",
-        "自然"
-      ],
-      "rating": null,
-      "recordedAt": "2026-10-11",
-      "completedAt": "2026-10-18",
-      "summary": "在平凡的日子里，留下一点值得记住的光。",
-      "review": [
-        {
-          "id": "review-10-1",
-          "type": "paragraph",
-          "spoiler": false,
-          "content": [
-            {
-              "type": "text",
-              "text": "这是一条原创演示记录，不代表对任何真实作品的评价。日常的片刻被轻轻拾起，像是夹在书页里的一片叶子。读到这里时，我想起了一个安静的午后。",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "review-10-2",
-          "type": "paragraph",
-          "spoiler": false,
-          "content": [
-            {
-              "type": "text",
-              "text": "我喜欢那些不急于给出答案的段落。它们留出空白，让人把自己的经历放进去。合上书以后，故事的节奏仍然在心里慢慢继续。",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "review-10-3",
-          "type": "paragraph",
-          "spoiler": true,
-          "content": [
-            {
-              "type": "text",
-              "text": "这一段用来演示剧透保护。实际使用时，可以逐段标记；默认阅读和图片分享都不会自动展开它。",
-              "marks": []
-            }
-          ]
-        }
-      ],
-      "notes": [
-        {
-          "id": "note-10",
-          "kind": "reflection",
-          "title": "关于慢下来",
-          "spoiler": false,
-          "body": [
-            {
-              "id": "note-body-10",
-              "type": "paragraph",
-              "spoiler": false,
-              "content": [
-                {
-                  "type": "text",
-                  "text": "不必把每一天都填满。留一点空间给散步、发呆，以及没有目的的阅读。",
-                  "marks": []
-                }
-              ]
-            }
-          ],
-          "source": null,
-          "commentary": [
-            {
-              "id": "note-comment-10",
-              "type": "paragraph",
-              "spoiler": false,
-              "content": [
-                {
-                  "type": "text",
-                  "text": "这是一条个人随想，不是作品摘录。",
-                  "marks": []
-                }
-              ]
-            }
-          ]
-        }
-      ],
-      "visibility": "public",
-      "kind": "book",
-      "status": "completed",
-      "pageCount": 530,
-      "thicknessMode": "auto",
-      "manualThickness": "regular",
-      "height": "regular",
-      "bodyColor": "#8b9e77",
-      "coverAssetId": null
-    },
-    {
-      "id": "book-12",
-      "title": "月亮与海",
-      "creators": [
-        "示例作者"
-      ],
-      "tags": [
-        "生活",
-        "随想"
-      ],
-      "rating": 4.9,
-      "recordedAt": "2026-10-12",
-      "completedAt": "2026-10-18",
-      "summary": "在平凡的日子里，留下一点值得记住的光。",
-      "review": [
-        {
-          "id": "review-11-1",
-          "type": "paragraph",
-          "spoiler": false,
-          "content": [
-            {
-              "type": "text",
-              "text": "这是一条原创演示记录，不代表对任何真实作品的评价。日常的片刻被轻轻拾起，像是夹在书页里的一片叶子。读到这里时，我想起了一个安静的午后。",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "review-11-2",
-          "type": "paragraph",
-          "spoiler": false,
-          "content": [
-            {
-              "type": "text",
-              "text": "我喜欢那些不急于给出答案的段落。它们留出空白，让人把自己的经历放进去。合上书以后，故事的节奏仍然在心里慢慢继续。",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "review-11-3",
-          "type": "paragraph",
-          "spoiler": true,
-          "content": [
-            {
-              "type": "text",
-              "text": "这一段用来演示剧透保护。实际使用时，可以逐段标记；默认阅读和图片分享都不会自动展开它。",
-              "marks": []
-            }
-          ]
-        }
-      ],
-      "notes": [
-        {
-          "id": "note-11",
-          "kind": "reflection",
-          "title": "关于慢下来",
-          "spoiler": false,
-          "body": [
-            {
-              "id": "note-body-11",
-              "type": "paragraph",
-              "spoiler": false,
-              "content": [
-                {
-                  "type": "text",
-                  "text": "不必把每一天都填满。留一点空间给散步、发呆，以及没有目的的阅读。",
-                  "marks": []
-                }
-              ]
-            }
-          ],
-          "source": null,
-          "commentary": [
-            {
-              "id": "note-comment-11",
-              "type": "paragraph",
-              "spoiler": false,
-              "content": [
-                {
-                  "type": "text",
-                  "text": "这是一条个人随想，不是作品摘录。",
-                  "marks": []
-                }
-              ]
-            }
-          ]
-        }
-      ],
-      "visibility": "public",
-      "kind": "book",
-      "status": "completed",
-      "pageCount": 565,
-      "thicknessMode": "auto",
-      "manualThickness": "regular",
-      "height": "regular",
-      "bodyColor": "#7798b6",
-      "coverAssetId": null
-    },
-    {
-      "id": "book-13",
-      "title": "缓慢生活",
-      "creators": [
-        "示例作者"
-      ],
-      "tags": [
-        "文学",
-        "自然"
-      ],
-      "rating": 4.64,
-      "recordedAt": "2026-10-13",
-      "completedAt": null,
-      "summary": "在平凡的日子里，留下一点值得记住的光。",
-      "review": [
-        {
-          "id": "review-12-1",
-          "type": "paragraph",
-          "spoiler": false,
-          "content": [
-            {
-              "type": "text",
-              "text": "这是一条原创演示记录，不代表对任何真实作品的评价。日常的片刻被轻轻拾起，像是夹在书页里的一片叶子。读到这里时，我想起了一个安静的午后。",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "review-12-2",
-          "type": "paragraph",
-          "spoiler": false,
-          "content": [
-            {
-              "type": "text",
-              "text": "我喜欢那些不急于给出答案的段落。它们留出空白，让人把自己的经历放进去。合上书以后，故事的节奏仍然在心里慢慢继续。",
-              "marks": []
-            }
-          ]
-        },
-        {
-          "id": "review-12-3",
-          "type": "paragraph",
-          "spoiler": true,
-          "content": [
-            {
-              "type": "text",
-              "text": "这一段用来演示剧透保护。实际使用时，可以逐段标记；默认阅读和图片分享都不会自动展开它。",
-              "marks": []
-            }
-          ]
-        }
-      ],
-      "notes": [
-        {
-          "id": "note-12",
-          "kind": "reflection",
-          "title": "关于慢下来",
-          "spoiler": false,
-          "body": [
-            {
-              "id": "note-body-12",
-              "type": "paragraph",
-              "spoiler": false,
-              "content": [
-                {
-                  "type": "text",
-                  "text": "不必把每一天都填满。留一点空间给散步、发呆，以及没有目的的阅读。",
-                  "marks": []
-                }
-              ]
-            }
-          ],
-          "source": null,
-          "commentary": [
-            {
-              "id": "note-comment-12",
-              "type": "paragraph",
-              "spoiler": false,
-              "content": [
-                {
-                  "type": "text",
-                  "text": "这是一条个人随想，不是作品摘录。",
-                  "marks": []
-                }
-              ]
-            }
-          ]
-        }
-      ],
-      "visibility": "public",
-      "kind": "book",
-      "status": "active",
-      "pageCount": 600,
-      "thicknessMode": "auto",
-      "manualThickness": "regular",
-      "height": "regular",
-      "bodyColor": "#dcad58",
-      "coverAssetId": "cover-book"
-    },
-    {
-      "id": "game-1",
-      "title": "午夜电台",
-      "creators": [
-        "独立工作室（示例）"
-      ],
-      "tags": [
-        "独立游戏",
-        "叙事"
-      ],
-      "rating": 4.6,
-      "recordedAt": "2026-09-20",
-      "completedAt": "2026-10-10",
-      "summary": "走进一个虚构的世界，把喜欢的瞬间留在这里。",
-      "review": [
-        {
-          "id": "game-review-0",
-          "type": "paragraph",
-          "spoiler": false,
-          "content": [
-            {
-              "type": "text",
-              "text": "这是原创的游戏演示感想，不是任何真实游戏的评价。慢慢探索、停下来听一段音乐，就是这段虚构旅程中最想留下的记忆。",
-              "marks": []
-            }
-          ]
-        }
-      ],
-      "notes": [
-        {
-          "id": "game-demo-note-atmosphere",
-          "kind": "observation",
-          "title": "示例 · 夜色与电台",
-          "spoiler": false,
-          "body": [
-            {
-              "id": "game-demo-atmosphere-1",
-              "type": "paragraph",
-              "spoiler": false,
-              "content": [
-                {
-                  "type": "text",
-                  "text": "这是一条原创排版示例，不代表真实游戏内容或个人游玩经历。",
-                  "marks": [
-                    "italic"
-                  ]
-                }
-              ]
-            },
-            {
-              "id": "game-demo-atmosphere-2",
-              "type": "paragraph",
-              "spoiler": false,
-              "content": [
-                {
-                  "type": "text",
-                  "text": "画面可以留白，记录也可以很短。这里放一条关于色彩、音乐与氛围的观察，看看便签贴在游玩小册子上的感觉。",
-                  "marks": []
-                }
-              ]
-            }
-          ],
-          "source": null,
-          "commentary": []
-        },
-        {
-          "id": "game-demo-note-reflection",
-          "kind": "reflection",
-          "title": "示例 · 给旅途留一点空白",
-          "spoiler": false,
-          "body": [
-            {
-              "id": "game-demo-reflection-1",
-              "type": "paragraph",
-              "spoiler": false,
-              "content": [
-                {
-                  "type": "text",
-                  "text": "慢一点，也没关系。",
-                  "marks": [
-                    "bold"
-                  ]
-                },
-                {
-                  "type": "text",
-                  "text": "便签不必写成完整的长评，可以只留一个念头，或一句想要以后再读到的话。",
-                  "marks": []
-                }
-              ]
-            },
-            {
-              "id": "game-demo-reflection-2",
-              "type": "paragraph",
-              "spoiler": false,
-              "content": [
-                {
-                  "type": "text",
-                  "text": "这一页用于演示粗体、段落与批注的搭配，不是实际游玩感想。",
-                  "marks": [
-                    "italic"
-                  ]
-                }
-              ]
-            }
-          ],
-          "source": null,
-          "commentary": [
-            {
-              "id": "game-demo-reflection-comment",
-              "type": "paragraph",
-              "spoiler": false,
-              "content": [
-                {
-                  "type": "text",
-                  "text": "示例批注：正文下面可以另留一小段补充，和当时记下的内容分开。",
-                  "marks": []
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "id": "game-demo-note-spoiler",
-          "kind": "observation",
-          "title": "示例 · 剧透折叠",
-          "spoiler": true,
-          "body": [
-            {
-              "id": "game-demo-spoiler-1",
-              "type": "paragraph",
-              "spoiler": false,
-              "content": [
-                {
-                  "type": "text",
-                  "text": "这是折叠区的演示内容，不包含真实剧情。正式使用时，可以把涉及结局、人物关系或解谜过程的笔记放在这里，让读者自行决定是否展开。",
-                  "marks": []
-                }
-              ]
-            }
-          ],
-          "source": null,
-          "commentary": []
-        }
-      ],
-      "visibility": "public",
-      "kind": "game",
-      "status": "completed",
-      "platforms": [
-        "PC",
-        "Switch"
-      ],
-      "releasedAt": null,
-      "caseColor": "#8b9e77",
-      "discColor": "#7798b6",
-      "stylizedCoverAssetId": "cover-game",
-      "originalImageAssetId": null,
-      "originalImageSpoiler": false
-    },
-    {
-      "id": "game-2",
-      "title": "归途",
-      "creators": [
-        "独立工作室（示例）"
-      ],
-      "tags": [
-        "独立游戏",
-        "探索"
-      ],
-      "rating": 4.25,
-      "recordedAt": "2026-09-21",
-      "completedAt": "2026-10-10",
-      "summary": "走进一个虚构的世界，把喜欢的瞬间留在这里。",
-      "review": [
-        {
-          "id": "game-review-1",
-          "type": "paragraph",
-          "spoiler": false,
-          "content": [
-            {
-              "type": "text",
-              "text": "这是原创的游戏演示感想，不是任何真实游戏的评价。慢慢探索、停下来听一段音乐，就是这段虚构旅程中最想留下的记忆。",
-              "marks": []
-            }
-          ]
-        }
-      ],
-      "notes": [],
-      "visibility": "public",
-      "kind": "game",
-      "status": "completed",
-      "platforms": [
-        "PC",
-        "Switch"
-      ],
-      "releasedAt": null,
-      "caseColor": "#7798b6",
-      "discColor": "#dcad58",
-      "stylizedCoverAssetId": "cover-game",
-      "originalImageAssetId": null,
-      "originalImageSpoiler": false
-    },
-    {
-      "id": "game-3",
-      "title": "静默之城",
-      "creators": [
-        "独立工作室（示例）"
-      ],
-      "tags": [
-        "独立游戏",
-        "叙事"
-      ],
-      "rating": 4.8,
-      "recordedAt": "2026-09-22",
-      "completedAt": "2026-10-10",
-      "summary": "走进一个虚构的世界，把喜欢的瞬间留在这里。",
-      "review": [
-        {
-          "id": "game-review-2",
-          "type": "paragraph",
-          "spoiler": false,
-          "content": [
-            {
-              "type": "text",
-              "text": "这是原创的游戏演示感想，不是任何真实游戏的评价。慢慢探索、停下来听一段音乐，就是这段虚构旅程中最想留下的记忆。",
-              "marks": []
-            }
-          ]
-        }
-      ],
-      "notes": [],
-      "visibility": "public",
-      "kind": "game",
-      "status": "completed",
-      "platforms": [
-        "PC",
-        "Switch"
-      ],
-      "releasedAt": null,
-      "caseColor": "#dcad58",
-      "discColor": "#ce8162",
-      "stylizedCoverAssetId": "cover-game",
-      "originalImageAssetId": null,
-      "originalImageSpoiler": false
-    },
-    {
-      "id": "game-4",
-      "title": "小小旅人",
-      "creators": [
-        "独立工作室（示例）"
-      ],
-      "tags": [
-        "独立游戏",
-        "探索"
-      ],
-      "rating": 0,
-      "recordedAt": "2026-09-23",
-      "completedAt": "2026-10-10",
-      "summary": "走进一个虚构的世界，把喜欢的瞬间留在这里。",
-      "review": [
-        {
-          "id": "game-review-3",
-          "type": "paragraph",
-          "spoiler": false,
-          "content": [
-            {
-              "type": "text",
-              "text": "这是原创的游戏演示感想，不是任何真实游戏的评价。慢慢探索、停下来听一段音乐，就是这段虚构旅程中最想留下的记忆。",
-              "marks": []
-            }
-          ]
-        }
-      ],
-      "notes": [],
-      "visibility": "public",
-      "kind": "game",
-      "status": "completed",
-      "platforms": [
-        "PC",
-        "Switch"
-      ],
-      "releasedAt": null,
-      "caseColor": "#ce8162",
-      "discColor": "#a497b7",
-      "stylizedCoverAssetId": "cover-game",
-      "originalImageAssetId": null,
-      "originalImageSpoiler": false
-    },
     {
       "id": "game-swan-song",
       "title": "SWAN SONG",
@@ -1813,7 +253,7 @@
         "r18",
         "多主控"
       ],
-      "rating": 4.95,
+      "rating": 4.8,
       "recordedAt": "2026-10-22",
       "completedAt": "2026-08-15",
       "summary": "读得很痛苦但是是神作",
@@ -2047,7 +487,7 @@
         "大正",
         "医疗"
       ],
-      "rating": 4.97,
+      "rating": 4.9,
       "recordedAt": "2026-11-27",
       "completedAt": "2025-05-18",
       "summary": "一个令人心碎但是很美好的故事",
@@ -2149,7 +589,8 @@
       "id": "game-little-busters",
       "title": "Little Busters!",
       "creators": [
-        "Key"
+        "Key",
+        "麻枝准"
       ],
       "tags": [
         "AVG",
@@ -2418,6 +859,556 @@
           "focusY": 58
         }
       ]
+    },
+    {
+      "id": "game-stella-of-the-end",
+      "title": "終のステラ",
+      "creators": [
+        "Key",
+        "田中ロミオ"
+      ],
+      "tags": [
+        "AVG",
+        "末世",
+        "科幻",
+        "公路片",
+        "机器人"
+      ],
+      "rating": 4.5,
+      "recordedAt": "2026-12-02",
+      "completedAt": "2024-01-13",
+      "summary": "是终结也是开始",
+      "review": [
+        {
+          "id": "review-stella-notice",
+          "type": "paragraph",
+          "spoiler": false,
+          "content": [
+            {
+              "type": "text",
+              "text": "",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "review-stella-intro-1",
+          "type": "paragraph",
+          "spoiler": false,
+          "content": [
+            {
+              "type": "text",
+              "text": "我很难停止对终结的幻想，每次站在楼宇林立的城市之中，我就开始想象城市终结时候的样子，铺满灰尘的，腐坏的，但又成了别的生命的栖居之处，这番景象甚至更具生命力。这个故事满足了我对终结世界的幻想，在这个世界里，曾经的斗争已经烟消云散，只有白骨还诉说着历史。",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "review-stella-intro-2",
+          "type": "paragraph",
+          "spoiler": false,
+          "content": [
+            {
+              "type": "text",
+              "text": "而Philia就在这样一个世界中醒来，带着成为人的梦想。可是成为人远没有想象得那么美好，世界充满危险，善良会遭受袭击，纷争存在，人类的一切都在走向衰亡。但这也是我喜欢口三才的原因: 他从不美化世界的暗面，而将暗面呈现出来，并描写角色如何面对，且人物的情感变化看起来都很合理，是经过推敲的，不会有很突兀的感觉。",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "review-stella-spoilers",
+          "type": "paragraph",
+          "spoiler": true,
+          "content": [
+            {
+              "type": "text",
+              "text": "不得不说角色情感的描写非常细腻。很喜欢章节对峙的一段煽情描写，这一章中Philia意识到了Jude可能并非为了让她成为人类而带她踏上旅途，而是另有目的，所以她想放弃去往老人的住所。这一段煽情把Jude情感的矛盾全部表现出来了:如果完全感性地考虑，此时他应当带Philia逃跑，虽然成功逃跑的概率微乎其微；完全理性考虑，他的选择应当是继续欺骗Philia，拿奖赏走人；但此时，他的理性已经开始偏移了，他没能选择欺瞒，而是将愤怒指向Philia，以一种拒绝否定的姿态，来维护过去自己的正确性: 他过去抛弃过家庭，通过否定自己对Philia的感情，他维持了过去选择的正确性。但矛盾之处在于，他一边否定他们之间的感情，一边确实把Philia当做了一个人，对物品我们没有愤怒的必要，即便欺瞒也不会良心不安，而Jude愤怒的举动，正是他将Philia视为一个人的体现。不过我被剧情感染的另一部分原因，是因为我对剧情的错误解读: 我误以为Jude拿枪对着Philia是因为他想让Philia绝望，希望把她变成不符合老人标准的废物人（毕竟有Delila的先例），然后就可以拿一半奖赏并把Philia带走，所以放了这么煽情的音乐是要结束了（我都脑补完了哭得稀里哗啦的才告诉我剧情不是这样）。\n\n然后就是关于结尾，在William阐述他的计划的时候，我很害怕看到让女主为世界牺牲的剧情。很多游戏的女主都是剧情工具人，制作人以她的牺牲骗取眼泪，这种剧情看多了我已经哭不出来了。好在这个游戏没有这么走，Jude代替Philia做出了选择，他反抗了William的计划，打破了Philia注定的永恒的孤独的命运。然而希望并未消失，虽然失去了AI孕育的可能拯救人类的宝贵智慧，但他将AE机器人蕴含的可能性交给了未来。\n\nJude拒绝Philia加入William计划，因为不认可Philia的自我牺牲\n\n我真的很喜欢最后的结局，当看到Philia和Jude重新踏上旅途，我感到一种轻盈感: 这场新的旅行是没有目的的，事情发生，被解决或无法解决，都好像发生得非常轻松。不知道人类的未来会不会终结，但是Philia的旅途才刚刚开始。\n\n整个故事关于机器人能否成为人这个问题给出了回答: 她们不必成为人，但她们可以和人一样，开拓广义的人类未来（这是一种博爱（确信））。不过读故事的过程中，我也产生了Philia比我更像一个人的感觉。所以人和机器人的区别在哪里？我想是在情感和自主思考行动的能力，而这这一定程度上和社会运转相违背的，从社会角度看人，人性是被隐藏的，而工具性被放大。希望我能珍惜作为人的体验: 体验情感，自由地去做去思考。",
+              "marks": []
+            }
+          ]
+        }
+      ],
+      "notes": [],
+      "visibility": "public",
+      "coverFocusX": 50,
+      "coverFocusY": 9,
+      "kind": "game",
+      "status": "completed",
+      "platforms": [
+        "PC"
+      ],
+      "releasedAt": "2022-09-30",
+      "caseColor": "#91bcb6",
+      "discColor": "#b7c8aa",
+      "stylizedCoverAssetId": "cover-stella-douban",
+      "originalImageAssetId": "image-5afc9e74-88b",
+      "originalImageSpoiler": false,
+      "originalImages": [
+        {
+          "assetId": "image-5afc9e74-88b",
+          "spoiler": false,
+          "fit": "cover",
+          "focusX": 50,
+          "focusY": 50
+        },
+        {
+          "assetId": "image-b8670747-78b",
+          "spoiler": false,
+          "fit": "cover",
+          "focusX": 50,
+          "focusY": 50
+        }
+      ]
+    },
+    {
+      "id": "book-flowers-for-algernon",
+      "title": "献给阿尔吉侬的花束",
+      "creators": [
+        "丹尼尔·凯斯"
+      ],
+      "tags": [
+        "小说",
+        "科幻",
+        "成长",
+        "心理"
+      ],
+      "rating": 4.5,
+      "recordedAt": "2026-12-02",
+      "completedAt": "2024-03-20",
+      "summary": "",
+      "review": [
+        {
+          "id": "algernon-review-1",
+          "type": "paragraph",
+          "spoiler": true,
+          "content": [
+            {
+              "type": "text",
+              "text": "刚开始读这个书的感受就是，居然有能提高智力这等好事（醒醒，这是小说!）。我还去网络上搜索了“如何提高智力”，看到的都是吃一些补剂，学一些新技能这样不知道有没有用的方法。不过想来IQ就算提升了一点，变化估计也不明显，但多学点新技能总归是好事。",
+              "marks": []
+            },
+            {
+              "type": "text",
+              "text": "\n\n",
+              "marks": []
+            },
+            {
+              "type": "text",
+              "text": "回到这本书，书里写了查理通过手术从低智力变成了超高智力。这本书以第一人称报告的形式，带我们“经历”了一遍他思想的变化，代入感非常强。虽然我们并无法经历这样急剧的智力变化，但从人出生到死亡，我们都会经历心智上的发展和衰退，这也是这本书极强代入感的原因之一。\n可是智力的增长真的是好事吗？查理智力增长后很快经历的一个变化就是，他认清了周围人对他的“友好”，其实只是嘲弄。他曾以为的朋友只是为了从他身上获得优越感。看清现实，确实有时候会让人更痛苦。就像如果我不曾去思考死亡，我可能能够一直快乐下去，可是尝试去看清世界，尝试不去欺骗自己，我能获得和过去混沌迷茫的状态不一样的体验。我无法说哪一种生活更幸福，但后一种生活让我拥有更多主动选择权，也让我更有勇气，比如在面对一些不重要的事情时不再恐惧。",
+              "marks": []
+            },
+            {
+              "type": "text",
+              "text": "\n\n",
+              "marks": []
+            },
+            {
+              "type": "text",
+              "text": "智力的提升带来最直接的好处是能力的提升，而以认清现实的痛苦为代价，我觉得是一笔划算的买卖。能力提升后，查理可以读写，可以理解世界上人类历史上创造出的一切的知识，虽然查理能够浸泡在知识之中的时间很有限，但他依然体会到了学习的美妙。学习自己感兴趣的东西，大概是人类本能的欲望。另外，通过查理短期内就能对学术有所建树的经历，我意识到，即便天才，大量的学习和输入也是很重要的。学习前人的想法是重要的: 想起以前哲学课老师讲的，古人的智力其实并不比现代人低，但他们看到的东西是有限的，局限了他们认知，但他们得到一些结论的思考过程依然是有趣的。作为一个普通人，我如果想要提升自己的认知水平，也需要从别人的思考中汲取经验。",
+              "marks": []
+            },
+            {
+              "type": "text",
+              "text": "\n\n",
+              "marks": []
+            },
+            {
+              "type": "text",
+              "text": "说完智力，来聊聊智力之外，即便查理获得了更高的智力，但他并没有因此就变得受欢迎，反而和所有人都更疏远了。智力并非无所不能的，更高的智力意味着更敏感更容易察觉别人的心思，但并不能直接让人学会如何处理与别人的关系。人际关系的处理可能更关乎经验和性格，也关乎体察情绪，以及接受和付出爱的能力，这需要长时间的学习。",
+              "marks": []
+            },
+            {
+              "type": "text",
+              "text": "\n\n",
+              "marks": []
+            },
+            {
+              "type": "text",
+              "text": "小说重点描写了查理如何和过去的自己相处，查理智力的上升伴随着记起更多过往的回忆，其中几乎没有快乐的回忆，都是比如被欺凌的、被欺骗的、被厌恶的，这个世界对残疾人并不友好，没有人有耐心向残疾人付出时间和爱，即便是他们最亲近的人。当查理智力提升以后，他就很难将现在的自己和过去的自己同一视，因为认知水平的巨大差距。但智力提升前的查理就在查理的内部，理解和接纳过去的自己很重要。我觉得这是一种自我关怀，知道一切事出有因，知道自己过去有认知上的问题，知道自己和过去相比在变好，不责怪自己或者别人，也能帮助我走出面对过往失败或痛苦回忆产生的负面情绪。",
+              "marks": []
+            },
+            {
+              "type": "text",
+              "text": "\n\n",
+              "marks": []
+            },
+            {
+              "type": "text",
+              "text": "而我感触最深的就是故事结尾，时间是有限的，查理的智力像流沙一样流走，他一点点变回了原来的查理: 他学过的知识、他学过的语言、他这六个月的记忆、他的读写能力，他开始遗忘一切。如果生命的旅途注定走向遗忘衰老死亡，我们是否还有必要去经历去学习？我和查理的答案一样，学习和经历是有意义的。即使我只是短暂地拥有这一生，留下的一切痕迹在这巨大的宇宙中也是微不足道的，但一点一滴的经历，对我自己都是有意义的。就像毛姆小说里写的那样，人生就是一块地毯，我想在上面绣上自己喜欢的图案，或许这个图案并不为别人认可，但这并不重要，只要我绣地毯的过程是快乐的，只要绣出来的图案我自己喜欢，一切就足够了。",
+              "marks": []
+            }
+          ]
+        }
+      ],
+      "notes": [],
+      "visibility": "public",
+      "kind": "book",
+      "status": "completed",
+      "pageCount": 288,
+      "thicknessMode": "auto",
+      "manualThickness": "regular",
+      "height": "regular",
+      "bodyColor": "#a1d6f7",
+      "coverAssetId": null
+    },
+    {
+      "id": "book-show-your-work",
+      "title": "Show Your Work!",
+      "creators": [
+        "Austin Kleon"
+      ],
+      "tags": [
+        "博客",
+        "工具书",
+        "创作",
+        "知识分享"
+      ],
+      "rating": 4,
+      "recordedAt": "2026-12-02",
+      "completedAt": "2024-01-25",
+      "summary": "",
+      "review": [
+        {
+          "id": "show-your-work-review-1",
+          "type": "paragraph",
+          "spoiler": false,
+          "content": [
+            {
+              "type": "text",
+              "text": "我总觉得自己是一个无聊的人，我也觉得自己没有创意。这本书帮助我给创意、有趣祛魅了。",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "show-your-work-review-2",
+          "type": "paragraph",
+          "spoiler": false,
+          "content": [
+            {
+              "type": "text",
+              "text": "创意并非独属于天才。对于凡人而言，创意更多在思想交流中产生的。我并不需要有闪电一般的灵感，但是我可以contribute to别人的想法，也从别人的想法中学习，可以成为一个scenius（社会的，更多社交的）。所以我应当更多地浏览/发布自己感兴趣的内容，去认识其他对我感兴趣的事物同样感兴趣的人，在和别人的交流中，就会有新的想法产生。",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "show-your-work-review-3",
+          "type": "paragraph",
+          "spoiler": false,
+          "content": [
+            {
+              "type": "text",
+              "text": "网络就是这样一个平台。在网上我可以发布自己做的成果，过程记录或者任何自己觉得有价值的东西。把东西写下来，是一个整理思考的过程，可以帮助整理散乱的事物之间的关系，方便回顾。记录过程，也可以帮助我按计划行事，可能一天能做的事情很少，但一年就能做很多事。总之，如果总把学的东西藏着，对自己其实也没有好处，它们只会被遗忘。当我把自己的东西分享给别人时，我也可以获得别人的反馈，也可以加深对事物的理解。",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "show-your-work-review-4",
+          "type": "paragraph",
+          "spoiler": false,
+          "content": [
+            {
+              "type": "text",
+              "text": "然后就是关于有趣。要成为一个有趣的人，其实是要发现对别的东西感兴趣，并做自己感兴趣的事情。",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "show-your-work-review-5",
+          "type": "paragraph",
+          "spoiler": false,
+          "content": [
+            {
+              "type": "text",
+              "text": "我开始接触一个新领域，学一个新东西的时候，总会担心学这个东西毫无用处，而不想花力气去学习。但其实，长远来看，学的东西都是没用的，我不能保证今天有用的东西，十年后还会有用，唯一有用的只有学习的能力。所以，关键不是想学这个东西有没有用，而是是否对这样东西感兴趣，学习感兴趣的事物本来就是快乐的，而学自己不喜欢的东西才要担心有没有用，因为可能花了很多精力学，但也没有获得学习的快乐，可能真的是毫无回报的。所以最好的方法就是，总是学习自己最感兴趣的技能，去发现这个领域是不是有什么可以学到的。",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "show-your-work-review-6",
+          "type": "paragraph",
+          "spoiler": false,
+          "content": [
+            {
+              "type": "text",
+              "text": "同时，进入一个新领域的时候，也不要害怕自己没有专业知识，是一个外行者。外行者有外行者的优势，我在别的领域的经验可以帮助我对新领域的问题产生不一样的看法。另外，要成为professional很困难，但是成为amateur很容易，我没有什么可以失去的，单凭爱好前行，本身就是快乐的事。",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "show-your-work-review-7",
+          "type": "paragraph",
+          "spoiler": false,
+          "content": [
+            {
+              "type": "text",
+              "text": "在这个AI大爆发的年代，我学的任何知识都可能迅速过时，我的生命和精力也是有限的，我只能专注于自己感兴趣的小部分问题，不断学习，不断实践，不断探索自己的边界，才是唯一不变的真理。",
+              "marks": []
+            }
+          ]
+        }
+      ],
+      "notes": [],
+      "visibility": "public",
+      "kind": "book",
+      "status": "completed",
+      "pageCount": 224,
+      "thicknessMode": "auto",
+      "manualThickness": "regular",
+      "height": "regular",
+      "bodyColor": "#e6c45c",
+      "coverAssetId": null
+    },
+    {
+      "id": "book-a-philosophy-of-software-design",
+      "title": "A Philosophy of Software Design",
+      "creators": [
+        "John Ousterhout"
+      ],
+      "tags": [
+        "技术",
+        "软件设计",
+        "编程思维",
+        "长期主义"
+      ],
+      "rating": 4.8,
+      "recordedAt": "2026-12-02",
+      "completedAt": "2023-12-27",
+      "summary": "",
+      "review": [
+        {
+          "id": "philosophy-software-design-review-1",
+          "type": "paragraph",
+          "spoiler": false,
+          "content": [
+            {
+              "type": "text",
+              "text": "读完这本书，收获更多的不是具体design的方法，而是mindset。\n\n现在回去看本书的封面觉得很有意思，上方是杂乱的线，代表复杂的implementation，而下方是整齐的线，代表interface；这表示本书最重要的一个观点，module should be deep，一个deep module有简单的interface，但是有复杂的implementation，隐藏了很多module使用者不需要的信息。deep module有助于减少complexity，对于module的使用者来说，需要了解得更少，但是能获得更多的。\n\n另一个收获就是investment mindset。我工作中也常常会以不知道如何design，觉得design太花时间，改动太大可能会破坏以往已经实现的功能为由，避免design，停留在feature-driven development的舒适区。但长时间地注重实现功能的开发（tactical programming）会导致complexity的叠加，此时需要修改一个很小的部分，也常常需要花很多的时间。而investment mindset的想法是可以花20%左右的时间去思考这些问题：为什么要实现这个功能；怎样实现这个feature才能让它好像一开始就在design中一样；如何用别的办法实现这个功能，和原方法相比有什么利弊；怎样才能让代码的读者更容易理解我的代码；有哪些代码是冗余的。可能我刚开始需要花更多的时间，但我相信长期的训练可以有益于自己对更复杂软件的实现。\n\ninvestment mindset是一种视角的转变，之前我evaluate我工作的完成可能是以单一的时间维度：如果我能在很快的时间让代码工作起来，就是好的；但是现在加入了complexity的维度：我要更多得考虑design，考虑减少系统的复杂度，让之后maintain起来更方便，也要提升自己对system abstraction的理解。\n\ninvestment mindset也是一种长期主义的心态，我应该做一些长期有益的事情。做项目并不是很短暂的过程，所以需要写unit test方便之后项目的重构，写comment & document方便之后修改的时候参考。同时生活中也是一样，我没必要纠结于一时的得失因为它会过去；我不能逃避面对问题因为之后同样的问题可能会再出现；我不用焦虑于当下自己做不好一些事情，因为只要我keep practice，总有一天自然而然就能做好。虽然好像是一些大道理，但是花一些时间想清楚，接下来只要去实践。\n\n总之，这本书相比别的具体介绍design pattern之类的设计书而言，并不是非常实用，但它用一整本书讲了为什么我要design，究竟有什么好处；我没有看过其他design类的书籍，但现在也有兴趣去探索一下相关的书籍。而且全书的逻辑非常清晰，例子很多，读起来也不吃力，是一本值得推荐的好书。",
+              "marks": []
+            }
+          ]
+        }
+      ],
+      "notes": [],
+      "visibility": "public",
+      "kind": "book",
+      "status": "completed",
+      "pageCount": 190,
+      "thicknessMode": "auto",
+      "manualThickness": "regular",
+      "height": "regular",
+      "bodyColor": "#aaeee2",
+      "coverAssetId": null
+    },
+    {
+      "id": "game-hoshizora-shiro",
+      "title": "星空列车与白的旅行",
+      "creators": [
+        "しらたまこ"
+      ],
+      "tags": [
+        "视觉小说",
+        "文字冒险",
+        "AVG",
+        "公路片",
+        "奇幻",
+        "生命",
+        "创作"
+      ],
+      "rating": 3.8,
+      "recordedAt": "2026-12-02",
+      "completedAt": "2025-08-10",
+      "summary": "世界是宝石箱——和故事本身没什么关系的随笔",
+      "review": [
+        {
+          "id": "review-shiro-notice",
+          "type": "paragraph",
+          "spoiler": false,
+          "content": [
+            {
+              "type": "text",
+              "text": "（结尾含有关键剧情剧透）",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "review-shiro-intro-1",
+          "type": "paragraph",
+          "spoiler": false,
+          "content": [
+            {
+              "type": "text",
+              "text": "看这个故事的时候莫名其妙地想到刚到大学上学的时光，那个时候的我觉得一切都很新鲜。那时我刚学会骑车，所以每天都骑着自行车在学校里瞎转悠，每一天都可以自己安排，或者去宿舍门口买冰淇淋吃，或者去图书馆看书，或者就啥也不干只是骑着车走遍学校里每一个角落。可能因为上大学以前的生活太过单一，所以大学的一切对我来说，就像第一次喝汽水，第一次吃BBQ的Noir感受到的一样，是新奇的，就像kirakira的宝石箱一样。",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "review-shiro-intro-2",
+          "type": "paragraph",
+          "spoiler": false,
+          "content": [
+            {
+              "type": "text",
+              "text": "学校有个桥洞，下坡的路特别陡。刚学会骑车那会儿，我总是不敢骑车冲下去。但渐渐地，熟悉骑车后，我就能轻松地骑车下坡了。刚上大学的那种新奇又自由的感觉，就像骑着自行车下坡的感觉，就是耳边风呼呼吹，很凉快很舒服，心里也是wakuwaku的。",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "review-shiro-intro-3",
+          "type": "paragraph",
+          "spoiler": false,
+          "content": [
+            {
+              "type": "text",
+              "text": "正是这种感觉，让当时的我很喜欢那个桥洞。桥洞的墙上有很多涂鸦，虽然我从未学过画画，但每次路过时，心里总会涌起一股冲动：“要是有一天，我也能在这里画一幅画就好了。”",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "review-shiro-intro-4",
+          "type": "paragraph",
+          "spoiler": false,
+          "content": [
+            {
+              "type": "text",
+              "text": "所以，当学生会的老师问有没有人愿意为学院在桥洞画一幅画时，我毫不犹豫地答应了。现在的我想想真的不可思议，因为我当时只有儿童画的经验，而且其实只是学业也就够忙了，并没有时间，但就因为那种wakuwaku的感觉我就答应了。",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "review-shiro-intro-5",
+          "type": "paragraph",
+          "spoiler": false,
+          "content": [
+            {
+              "type": "text",
+              "text": "于是，我就骑着我的自行车去学校外面的装修市场买了颜料和喷漆，认真设计了图案，给学生会老师确认过后，就兴冲冲地跑去画了。当然结果是惨败的——毕竟我没有真的摸着画笔画画的经验，画出来的完全是乱涂乱画。但后来，学生会的老师叫来了很多人帮忙，大家一起重新画了一遍，最终的效果总算和设计稿差不多了。这是我一个人无论如何也没法完成的事情。",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "review-shiro-intro-6",
+          "type": "paragraph",
+          "spoiler": false,
+          "content": [
+            {
+              "type": "text",
+              "text": "但很长一段时间，我都没办法坦然地面对这幅重新画过的涂鸦画，因为想起它的时候，我总会想起我自己完成的那幅失败的画，会联想起那种失败的羞耻感。甚至让我觉得，原来这种wakuwaku的心情带来的不全是好事，也会有挫败感。再然后，连画过这幅画这件事本身，连同着那种wakuwaku的感觉，也被我遗忘了，直到我再读到这个故事。",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "id": "review-shiro-spoilers",
+          "type": "paragraph",
+          "spoiler": true,
+          "content": [
+            {
+              "type": "text",
+              "text": "我已经不是一个会对那些稀松平常的小事感到kirakira的大人了，就像故事的主角一样，因为画了太多的画，已经想不起来用纸笔画画的兴奋感了。我也因为大体的事情都体验过了，就算偶尔再体验一些新的事情，也很少会有过去那种新奇感。但故事最后，shiro拼尽全力想为mashiro画一幅素描，那种kirakira的心情却仍让我感动。我想这是在提醒我，其实我们并没有失去对一件事感到兴奋，想要去做的心情，只是它变得微弱了。\n\n如今再回想起那幅涂鸦画，我已经释怀了。如果没有那种wakuwaku的心情，如果没有朋友们的帮助，我根本无法完成它。它让我认清自己能力的边界，也让我发现，自己总是太在意失败了，以至于忽略了那幅和朋友们一起完成的kirakira的涂鸦画。\n\n是的，虽然因为挫败我一直想要逃避，但是那种kirakira的心情就在我的内部。\n\n读到这个故事，我再次回想起了这种kirakira的心情。作者说，“世界是装满闪闪发光宝石的宝石箱”，对我而言早已不是这样，可能这个宝石箱里只剩下很少一部分的宝石了，但正因为所剩无几，反而更珍贵。如果还能感受到那种kirakira的心情，我想我会珍惜它。",
+              "marks": []
+            }
+          ]
+        }
+      ],
+      "notes": [
+        {
+          "id": "quote-shiro-1",
+          "kind": "quote",
+          "title": "",
+          "spoiler": false,
+          "body": [
+            {
+              "id": "quote-shiro-1-body",
+              "type": "paragraph",
+              "spoiler": false,
+              "content": [
+                {
+                  "type": "text",
+                  "text": "「老いというやつだろうか? 分からないけど、新しい景色を見ても、新しいものを食べても、それは過去にあった何に似ているか。みたいな分析を脳が勝手に初めてしまう。勝手に過去の体験と重ねて、それで納得してしまう。」",
+                  "marks": []
+                }
+              ]
+            }
+          ],
+          "source": {
+            "title": "星空列车与白的旅行"
+          },
+          "commentary": []
+        },
+        {
+          "id": "quote-shiro-2",
+          "kind": "quote",
+          "title": "",
+          "spoiler": false,
+          "body": [
+            {
+              "id": "quote-shiro-2-body",
+              "type": "paragraph",
+              "spoiler": false,
+              "content": [
+                {
+                  "type": "text",
+                  "text": "「線香花火を見たって、過去人の鄉愁を感じるだけで純粋にその輝きに感動することもない。」",
+                  "marks": []
+                }
+              ]
+            }
+          ],
+          "source": {
+            "title": "星空列车与白的旅行"
+          },
+          "commentary": []
+        },
+        {
+          "id": "quote-shiro-3",
+          "kind": "quote",
+          "title": "",
+          "spoiler": false,
+          "body": [
+            {
+              "id": "quote-shiro-3-body",
+              "type": "paragraph",
+              "spoiler": false,
+              "content": [
+                {
+                  "type": "text",
+                  "text": "「世界はキラキラの詰まった宝石箱かも知れないが、キラキラに価値を感じられなくなる。」",
+                  "marks": []
+                }
+              ]
+            }
+          ],
+          "source": {
+            "title": "星空列车与白的旅行"
+          },
+          "commentary": []
+        }
+      ],
+      "visibility": "public",
+      "kind": "game",
+      "status": "completed",
+      "platforms": [
+        "PC",
+        "Steam Deck"
+      ],
+      "releasedAt": "2021-05-14",
+      "caseColor": "#779ab2",
+      "discColor": "#b7c8aa",
+      "stylizedCoverAssetId": "cover-shiro-douban",
+      "originalImageAssetId": null,
+      "originalImageSpoiler": false
     }
   ],
   "shelf": {
@@ -2457,7 +1448,7 @@
           {
             "id": "decor-35069d40-95e",
             "kind": "decoration",
-            "x": 310,
+            "x": 250,
             "assetId": "decor-rewrite-kotori-a",
             "scale": 1,
             "verticalOffset": 8,
@@ -2466,11 +1457,12 @@
           {
             "id": "group-rewrite",
             "kind": "group",
-            "x": 445,
+            "x": 380,
             "presentation": "front",
             "gap": 10,
             "itemIds": [
-              "game-rewrite"
+              "game-rewrite",
+              "game-stella-of-the-end"
             ]
           }
         ]
@@ -2520,33 +1512,41 @@
         "clearance": 200,
         "objects": [
           {
-            "id": "group-stack",
+            "id": "group-4afd53a9-18b",
             "kind": "group",
-            "x": 40,
+            "x": 25,
             "presentation": "stack",
-            "gap": 0,
+            "gap": 6,
             "itemIds": [
-              "book-7",
-              "book-8",
-              "book-9"
+              "book-show-your-work",
+              "book-flowers-for-algernon",
+              "book-a-philosophy-of-software-design"
             ]
           },
           {
-            "id": "group-spines-b",
+            "id": "group-3eb86420-cb5",
             "kind": "group",
-            "x": 485,
-            "presentation": "spine",
-            "gap": 7,
+            "x": 480,
+            "presentation": "front",
+            "gap": 6,
             "itemIds": [
-              "book-10",
-              "book-11",
-              "book-12"
+              "game-hoshizora-shiro"
+            ]
+          },
+          {
+            "id": "group-paper-moon",
+            "kind": "group",
+            "x": 615,
+            "presentation": "front",
+            "gap": 12,
+            "itemIds": [
+              "book-paper-moon"
             ]
           },
           {
             "id": "decor-10fd69dd-a6e",
             "kind": "decoration",
-            "x": 250,
+            "x": 270,
             "assetId": "decor-koala-simple-c",
             "scale": 1,
             "verticalOffset": 4,
@@ -2555,21 +1555,11 @@
           {
             "id": "decor-98748b13-6e5",
             "kind": "decoration",
-            "x": 690,
+            "x": 855,
             "assetId": "decor-christmas-tree-simple-a",
             "scale": 1.1,
             "verticalOffset": 3,
             "description": ""
-          },
-          {
-            "id": "group-paper-moon",
-            "kind": "group",
-            "x": 815,
-            "presentation": "front",
-            "gap": 12,
-            "itemIds": [
-              "book-paper-moon"
-            ]
           }
         ]
       }
